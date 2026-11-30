@@ -1,0 +1,26 @@
+(a) Pairs of broad EU measure and target group (outside textiles, dated)
+eu_id challenger code  year  crossover_year  after_crossover  never_crossed  imports_rose_4y  d4_log_imports
+ E-12         CN  665  1994             NaN            False           True             True            0.92
+ E-12         CN  666  1994          1998.0            False          False             True            1.37
+ E-12         CN  724  1994             NaN            False           True             True            2.65
+ E-12         CN  851  1994          1993.0             True          False             True            1.28
+ E-12         CN  894  1994          1991.0             True          False             True            1.79
+ E-01         JP  732  1977          1980.0            False          False             True            1.07
+ E-04         JP  732  1991          1980.0             True          False             True            0.37
+ E-03         JP  891  1983          1968.0             True          False             True            0.97
+ E-09         KR  851  1988             NaN            False           True             True            1.40
+ E-10         KR  851  1988             NaN            False           True             True            1.40
+after the world crossover: 4 of 10; before: 2; group never crossed: 4; imports into the EC rose in the four years before: 10 of 10
+
+(b) Panel: 248 group series, 7424 group-years at risk, 8 starts
+    raw start rates per 100 group-years: before the crossover 0.07 (5), after 0.61 (3)
+    world crossover, raw: rate ratio 6.81; score t=1.19; wild bootstrap one-sided p=0.209 (G=26, starts=8, N=329)
+    world crossover, at given exports and EC imports: rate ratio 0.95; score t=-0.09; wild bootstrap one-sided p=0.516 (G=26, starts=8, N=329)
+    log export ratio, at given exports and EC imports: per doubling +41%; score t=1.61; wild bootstrap one-sided p=0.054 (G=26, starts=8, N=329)
+    log imports into the EC, at given challenger exports: per doubling +140%; score t=1.36; wild bootstrap one-sided p=0.101 (G=26, starts=8, N=329)
+    four-year change of log imports into the EC: per doubling -19%; score t=-1.05; wild bootstrap one-sided p=0.842 (G=26, starts=8, N=329)
+    log export ratio, with the import change: per doubling +37%; score t=1.50; wild bootstrap one-sided p=0.065 (G=26, starts=8, N=329)
+
+(c) Measure-level placebo (each dated broad measure once, mean over covered groups)
+    log export ratio: 6 measures; mean at the start 0.29, shifted -0.35; one-sided p=0.001
+    four-year change of log imports into the EC: 6 measures; mean at the start 1.14, shifted 0.70; one-sided p=0.127

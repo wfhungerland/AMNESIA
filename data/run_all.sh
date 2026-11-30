@@ -29,5 +29,7 @@ python3 data/register_sweep_selection.py data/population_panel.csv > data/regist
 run tests_sequence.py; run tests_cycle.py
 run tests_initiation.py; run tests_robust_timing.py
 run tests_timing_sample.py; run tests_hansard_breaks.py; run hansard_motives.py; run crec_strategic.py
+# European register (Section 6, Appendix M); raw data: eu_cellar_fetch.py, eu_comtrade_fetch.py, eu_comtrade_imports_fetch.py
+run eu_population.py; run eu_tests.py
 # Figures
 python3 manuscript/figures/fig_story.py; python3 manuscript/figures/fig_e1.py; python3 manuscript/figures/fig_e2_crec.py

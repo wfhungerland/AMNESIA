@@ -1,0 +1,11 @@
+eu_id,challenger,code,year,crossover_year,after_crossover,never_crossed,imports_rose_4y,d4_log_imports
+E-12,CN,665,1994,,False,True,True,0.92
+E-12,CN,666,1994,1998.0,False,False,True,1.37
+E-12,CN,724,1994,,False,True,True,2.65
+E-12,CN,851,1994,1993.0,True,False,True,1.28
+E-12,CN,894,1994,1991.0,True,False,True,1.79
+E-01,JP,732,1977,1980.0,False,False,True,1.07
+E-04,JP,732,1991,1980.0,True,False,True,0.37
+E-03,JP,891,1983,1968.0,True,False,True,0.97
+E-09,KR,851,1988,,False,True,True,1.4
+E-10,KR,851,1988,,False,True,True,1.4

@@ -876,6 +876,52 @@ The two completed East Asian cases stalled between 0.70 and 0.80 of the American
 This pattern is descriptive. Domestic explanations remain strong (Acemoglu, Aghion and Zilibotti 2006; Eichengreen, Park and Shin 2012). In a sample of this size, regression to the mean would produce the same observations (Pritchett and Summers 2014). China's pause began at a much lower level. It therefore appears to reflect domestic misallocation, and an approach to the frontier seems an unlikely cause.
 
 
+# M. A second incumbent: the European Community
+
+**M.1 Register.** The register lists measures of the European Community and of its member states against Japan, Korea and China (`data/eu_register.csv`). Candidate acts come from a sweep of the Official Journal through the Publications Office's Cellar database: all 978 acts from 1960 to 2022 whose English title names imports from Japan, Korea or China together with surveillance, quotas, restraint, safeguards or protective measures (`data/eu_cellar_fetch.py`, `data/eu_cellar_acts.csv`). Anti-dumping and countervailing acts are left out, as are the periodic re-establishments of customs duties after preferential ceilings were reached, which are rule-based. The texts of the selected acts were read in full (`data/eu_cellar_text.py`). Arrangements not published in the Official Journal come from the GATT review of the Community's trade policy (GATT 1991a, Table IV.6; GATT 1991b), a GATT Council record (GATT 1992) and answers in the House of Commons. Scores follow Table A.1. Community surveillance alone scores 2. A restraint scores 4 only where a quantity ceiling or a binding limit is documented; moderation without a documented ceiling scores 2. National quotas authorised under Community law count as measures of the incumbent, with their scope recorded.
+
+**Table M.1. Register of Community and national measures**
+
+| ID | Year | Target | Measure | Form | Scope | IR | SITC Rev. 1 | Source |
+|---|---|---|---|---|---|---|---|---|
+| E-01 | 1977 | JP | Quota on Japanese motorcycles of 380 cc or more imported into Italy: 18,000 units in 1977 (linked to the dispute on Japanese imports of ski boots) | unilateral | national (Italy) | 4 | 732 | OJ L 188 28.7.1977 p. 11 (CELEX 31977R1692) |
+| E-02 | 1977 | JP | Community quantitative limits on certain Japanese textile products under the EEC-Japan agreement on trade in textiles | negotiated | Community | 4 | 65;84 | OJ L 248 29.9.1977 p. 1 (CELEX 31977R2127) |
+| E-03 | 1983 | JP | Japanese restraint of exports of video tape recorders to the Community for three years; 1983 ceiling 4.55 million units including kits, with an export floor price | negotiated | Community | 4 | 891 | HC Deb 4 March 1983 vol 38 cc255-6W; OJ L 371 30.12.1982 (CELEX 31982R3545); OJ L 77 23.3.1983 (CELEX 31983R0653) |
+| E-04 | 1991 | JP | EC-Japan arrangement on cars and light vans: Commission and MITI agree annual export forecasts to the Community and to restricted national markets until 31 December 1999 | negotiated | Community | 4 | 732 | HC Deb 20 April 1993 vol 223 c74W; HC Deb 27 January 1992 vol 202 c433W; HC Deb 16 November 1998 vol 319 cc427-8W; GATT/1505 (4 April 1991) |
+| E-05 | undated | JP | National limits on Japanese cars: Italy 2,500 and Spain 1,000 units a year under bilateral quotas, France 3 per cent of registrations, UK industry-to-industry understanding | unilateral | national (IT; ES; FR; UK) | 4 | 732 | GATT/1505 (4 April 1991) p. 12; GATT C/RM/S/10B (18 March 1991) Table IV.6; HC Deb 20 May 1981 vol 5 cc278-9; HC Deb 29 June 1983 (manufactured goods: UK 11 per cent ceiling) |
+| E-06 | undated | JP | Voluntary restraint arrangement on Japanese machine tools (machining centres, NC lathes, planing and gear-cutting machines) with Community surveillance; extended in 1992 | negotiated | Community | 4 | 715 | GATT C/RM/S/10B (18 March 1991) Table IV.6; GATT C/RM/M/23 (12 May 1992) para. 134; OJ L 54 28.2.1981 (CELEX 31981R0536) |
+| E-07 | undated | JP | Japanese steel exports to the Community under export cartels | negotiated | Community | 4 | 67 | GATT C/RM/S/10B (18 March 1991) Table IV.6 |
+| E-08 | 1976 | KR | Community quantitative limits and Korean voluntary restraint on certain textile products under the EEC-Korea agreement on trade in textiles | negotiated | Community | 4 | 65;84 | OJ L 282 13.10.1976 p. 1 (CELEX 31976R2474) |
+| E-09 | 1988 | KR;TW | Import authorisations up to quantitative ceilings for footwear from South Korea and Taiwan imported into Italy, March 1988 to June 1990 (South Korea 9.3 million pairs in 1988) | unilateral | national (Italy) | 4 | 851 | OJ L 54 1.3.1988 p. 59 (CELEX 31988R0561) |
+| E-10 | 1988 | KR;TW | Import authorisations up to quantitative ceilings for footwear from South Korea and Taiwan imported into France | unilateral | national (France) | 4 | 851 | OJ L 166 1.7.1988 p. 6 (CELEX 31988R1857) |
+| E-11 | 1980 | CN | Quantitative limits on certain textile products from the People's Republic of China under the EEC-China textile agreement (first implementing act) | negotiated | national (UK) within Community regime | 4 | 65;84 | OJ (CELEX 31980R0633) |
+| E-12 | 1994 | CN | Community quantitative quotas on gloves, footwear, porcelain and ceramic tableware, glassware, radio receivers and toys from China | unilateral | Community | 4 | 841;851;666;665;724;894 | OJ L 67 10.3.1994 p. 89 (CELEX 31994R0519) |
+| E-13 | 2005 | CN | Memorandum of understanding on quantitative limits for ten categories of Chinese textiles and clothing | negotiated | Community | 4 | 65;84 | OJ C 170 9.7.2005 p. 9 (CELEX 52005XC0709(02)) |
+| E-14 | 1983 | JP | Negotiated restriction on exports of Japanese fork-lift trucks | negotiated | Community | 3 | 719 | HC Deb 29 June 1983 (Parkinson); OJ L 77 23.3.1983 (CELEX 31983R0653) |
+| E-15 | 1981 | JP | Community surveillance of Japanese cars, colour television sets and tubes and machine tools; Council calls for Japanese moderation of car exports | unilateral | Community | 2 | 732;724;729;715 | OJ L 54 28.2.1981 (CELEX 31981R0535 to 0537); HC Deb 20 May 1981 vol 5 cc278-9 |
+| E-16 | 1986 | KR | Community surveillance of Korean video tape recorders (export moderation by mid-1990) | negotiated | Community | 2 | 891 | OJ (CELEX 31986R0235); GATT C/RM/S/10B Table IV.6 |
+
+**M.2 Data.** The incumbent's exports are the exports of the twelve members to the world minus their exports to each other, SITC Revision 1, 1962-1999 (UN Comtrade; `data/eu_comtrade_fetch.py`). The EC-12 is held fixed over the period. Crossovers follow the American rule (`data/eu_population.py`, `data/eu_crossovers.csv`): Japan overtakes the EC-12 in 19 groups, Korea in 3 and China in 14 by 1999. Imports into the Community are the challenger's reported exports to the twelve members (`data/eu_comtrade_imports_fetch.py`); for China they begin in 1984.
+
+**M.3 Tests** (`data/eu_tests.py`, `data/eu_tests.txt`, `data/eu_pairs.csv`). Outside textiles, the six dated broad measures form ten pairs of measure and product group:
+
+| ID | Target | SITC group | Start | World crossover | Change in log imports into the EC, four years before |
+|---|---|---|---|---|---|
+| E-12 | CN | 665 | 1994 | none | 0.92 |
+| E-12 | CN | 666 | 1994 | 1998 | 1.37 |
+| E-12 | CN | 724 | 1994 | none | 2.65 |
+| E-12 | CN | 851 | 1994 | 1993 | 1.28 |
+| E-12 | CN | 894 | 1994 | 1991 | 1.79 |
+| E-01 | JP | 732 | 1977 | 1980 | 1.07 |
+| E-04 | JP | 732 | 1991 | 1980 | 0.37 |
+| E-03 | JP | 891 | 1983 | 1968 | 0.97 |
+| E-09 | KR | 851 | 1988 | none | 1.4 |
+| E-10 | KR | 851 | 1988 | none | 1.4 |
+
+Four pairs come after the crossover, two before (Italian motorcycle quota, 1977, before Japan overtook the EC-12 in road vehicles as a whole; Chinese porcelain, 1994), and in four the challenger never overtook the EC-12 (Korean footwear, Chinese glassware and radios). Imports into the Community rose in all ten. In a panel of 248 group series (Japan and Korea 1962-1999, China 1984-1999, textiles excluded), the raw start rate is 0.07 per 100 group-years before the crossover and 0.61 after (5 and 3 starts). With few starts, only the gradient approaches significance: at given exports and imports into the EC, a doubling of the export ratio goes with a start rate 41 per cent higher (wild bootstrap one-sided p = 0.054, 26 divisions); the level of imports into the EC gives p = 0.10 and their four-year change p = 0.84. At the level of measures, the mean log export ratio of the covered groups in the start year is 0.29, against −0.35 in shifted years (p = 0.001); the four-year import change is 1.14 against 0.70 (p = 0.13).
+
+**M.4 Limits.** The register covers Community acts by their titles and arrangements reported by GATT and Hansard; informal arrangements that left no trace in these sources are missing. Three broad entries cannot be dated (national car quotas, machine tools, steel). The world-market crossover uses extra-Community exports, which leave out the members' sales in each other's markets, the main market the national quotas protected.
+
 # References
 
 Acemoglu, D., Aghion, P. and Zilibotti, F. (2006) 'Distance to frontier, selection, and economic growth', *Journal of the European Economic Association*, 4(1), pp. 37-74.
@@ -929,6 +975,12 @@ FRUS (1987) *Foreign Relations of the United States, 1955-1957, Vol. IX: Foreign
 Funabashi, Y. (1988) *Managing the Dollar: From the Plaza to the Louvre*. Washington, DC: Institute for International Economics.
 
 Gao, Z. and Tisdell, C. (2004) 'Television production: its changing global location, the product cycle and China', Working Papers on Economic Theory, Applications and Issues No. 26. Brisbane: The University of Queensland, January.
+
+GATT (1991a) *Trade Policy Review: European Communities. Report by the Secretariat, Volume B*. C/RM/S/10B, 18 March 1991. Geneva: GATT.
+
+GATT (1991b) 'Trade Policy Review Mechanism: European Communities', press release GATT/1505, 4 April 1991. Geneva: GATT.
+
+GATT (1992) *Council, Trade Policy Review Mechanism: Minutes of meeting*. C/RM/M/23, 12 May 1992. Geneva: GATT.
 
 House of Commons (1888) *Return (in continuation of Parliamentary Paper, No. 312, of Session 1887), bringing the Tables therein up to Date, together with such later Information as can be given on the Employment of Labour in the various Sugar Industries of the United Kingdom*. House of Commons Papers 1888, No. 353. London: Henry Hansard and Son.
 
