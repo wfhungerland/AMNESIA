@@ -34,6 +34,12 @@ P["lr"] = np.clip(np.log((P.x_ch + 1e5) / (P.x_us + 1e5)), -5, 5)
 g = P.groupby(["challenger", "code"])
 for c in ("lx_ch", "lx_us", "bal"):
     P[f"d5_{c}"] = g[c].diff(5)
+# (10)-(12) Challenger's rise or US weakness: hold each side at its base level (mean of the group's first three
+# years in the panel) and let only the other side move. lr = base ratio + rise of challenger - rise of US.
+for c in ("lx_ch", "lx_us"):
+    P[f"b_{c}"] = g[c].transform(lambda s: s.iloc[:3].mean())
+    P[f"r_{c}"] = P[c] - P[f"b_{c}"]
+P["lr_chonly"] = P.lx_ch - P.b_lx_us
 P = P[P.at_risk == 1].copy()
 P["fe"] = (P.year.astype(str) + P.challenger).astype(object)
 P["div"] = ("s1_" + P.code.str[:2]).astype(object)
@@ -51,9 +57,15 @@ def fit(f, df, label, terms):
         cov_type="cluster", cov_kwds={"groups": pd.factorize(df["div"])[0]}, maxiter=300)
     out.append(f"{label} (N={int(m.nobs)}, starts={int(df.broad.sum())}): " + "; ".join(
         f"{t} {m.params[t]:+.2f} (p={m.pvalues[t]:.3f})" for t in terms if t in m.params))
+    for t in ("lr_chonly", "r_lx_ch", "r_lx_us"):
+        if t in m.params:
+            lo, hi = m.conf_int().loc[t]
+            out.append(f"    {t} per doubling: {np.expm1(m.params[t] * np.log(2)):+.0%} "
+                       f"({np.expm1(lo * np.log(2)):+.0%} to {np.expm1(hi * np.log(2)):+.0%})")
 
 
-T = ["lr", "lx_ch", "lx_us", "lm_us", "bal", "d5_lx_ch", "d5_lx_us", "d5_bal"]
+T = ["lr", "lx_ch", "lx_us", "lm_us", "bal", "d5_lx_ch", "d5_lx_us", "d5_bal",
+     "lr_chonly", "b_lx_ch", "b_lx_us", "r_lx_ch", "r_lx_us"]
 fit("lx_ch + lx_us + lm_us + C(fe)", P, "(1) levels", T)
 fit("lx_ch + lx_us + lm_us + d5_lx_ch + d5_lx_us + C(fe)", P, "(2) levels and five-year changes", T)
 fit("bal + lx_ch + lm_us + C(fe)", P, "(3) US balance against the rest of the world, at given challenger exports and imports", T)
@@ -64,5 +76,8 @@ E = P[P.grp.isin(P[P.broad == 1].grp)]
 fit("lr + lx_ch + C(grp) + C(challenger):t", E, "(7) within groups: export ratio, group effects, challenger trends", T)
 fit("lx_ch + lx_us + C(grp) + C(challenger):t", E, "(8) within groups: levels", T)
 fit("lr + bal + lx_ch + C(grp) + C(challenger):t", E, "(9) within groups: export ratio and US balance", T)
+fit("lr_chonly + lm_us + C(fe)", P, "(10) challenger-only ratio: challenger exports over US exports at base", T)
+fit("b_lx_ch + b_lx_us + r_lx_ch + r_lx_us + lm_us + C(fe)", P, "(11) decomposition: base levels, rise of challenger, rise of US", T)
+fit("b_lx_ch + b_lx_us + r_lx_ch + lm_us + C(fe)", P, "(12) as (11), rise of challenger only", T)
 (D / "robust_disadvantage.txt").write_text("\n".join(out) + "\n")
 print("\n".join(out))
