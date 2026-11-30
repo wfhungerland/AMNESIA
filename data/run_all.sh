@@ -21,6 +21,8 @@ run crecb_salience.py; run crecb_korea.py; run crecb_share.py; run crecb_control
 run cases_test.py; run geopolitics.py; run conditionality.py
 run register_recode.py
 run robust_broad.py; run robust_measure.py; run robust_form.py; run robust_disadvantage.py
+python3 data/register_sweep_textiles_check.py data/population_panel.csv > data/register_sweep_textiles_check.txt
+python3 data/register_sweep_selection.py data/population_panel.csv > data/register_sweep_selection.txt
 # Sequence and business-cycle tests (Section 4, Appendix C)
 run tests_sequence.py; run tests_cycle.py
 run tests_initiation.py; run tests_robust_timing.py

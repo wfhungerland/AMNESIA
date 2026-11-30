@@ -1,0 +1,10 @@
+population_panel.csv JP s1 all 41 0.22 0.22
+population_panel.csv JP s1 notex 39 0.21 0.21
+population_panel.csv KR s1 all 25 0.36 0.36
+population_panel.csv KR s1 notex 20 0.2 0.2
+population_panel.csv KR s3 all 13 0.0 0.0
+population_panel.csv KR s3 notex 13 0.0 0.0
+population_panel.csv CN s3 all 70 0.03 0.03
+population_panel.csv CN s3 notex 67 0.0 0.0
+population_panel.csv CN hs4 all 242 0.74 0.0
+population_panel.csv CN hs4 notex 224 0.72 0.0

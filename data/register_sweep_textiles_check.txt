@@ -1,0 +1,2 @@
+population_panel.csv all starts 36 pre 21 ['post:3.50(1.68-7.28)', 'post:1.81(0.93-3.54)', 'lr:1.36(1.19-1.55)']
+population_panel.csv no textiles 65/84 starts 21 pre 8 ['post:5.35(2.13-13.41)', 'post:3.07(1.32-7.13)', 'lr:1.33(1.10-1.60)']
