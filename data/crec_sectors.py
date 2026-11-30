@@ -65,7 +65,10 @@ cr = pd.read_csv(D / "population_crossovers.csv", dtype={"code": str})
 cr = cr[cr.challenger == "CN"].copy()
 cr["sector"] = [fine_of(d, c) for d, c in zip(cr.data, cr.code)]
 reg = pd.read_csv(D / "broad_register.csv", dtype=str)
-reg = reg[reg.target.str.contains("CN") & (reg.instrument_id != "B-20") & (reg.reach.astype(int) >= 4)]
+# Textilabkommen (Codes nur SITC 65 und 84) zaehlen nicht, wie im Hauptpanel (data/robust_broad.py);
+# sie stehen unten als Robustheit. B-50 traegt HS 7019 (Glasfaser), das sonst Glas und Keramik zuordnen wuerde.
+reg = reg[reg.target.str.contains("CN") & (reg.instrument_id != "B-20") & (reg.reach.astype(int) >= 4)
+          & (reg.codes_s3 != "65;84")]
 pw = pd.read_csv(D / "population_weight.csv", dtype={"code": str})
 pw = pw[pw.challenger == "CN"].copy()
 pw["sector"] = [fine_of(d, c) for d, c in zip(pw.data, pw.code)]
@@ -151,6 +154,10 @@ T["measure_robust"] = T.measure | T.sector.isin(["tires", "textiles_apparel"])
 for col in ["voice_2001_2017", "voice_pre", "voice_post"]:
     obs, p, k, n0 = perm_p(T[col], T.measure_robust)
     out.append(f"Robustheit (Reifen und Textil mit Massnahme) {col}: Differenz {obs:+.2f}, p = {p:.3f} (n={k} gegen {n0})")
+T["measure_textile"] = T.measure | (T.sector == "textiles_apparel")
+for col in ["voice_2001_2017", "voice_pre", "voice_post"]:
+    obs, p, k, n0 = perm_p(T[col], T.measure_textile)
+    out.append(f"Robustheit (Textil mit Massnahme, Register B-43 bis B-50, B-67, B-68) {col}: Differenz {obs:+.2f}, p = {p:.3f} (n={k} gegen {n0})")
 
 # Test C: Abstufung der 301-Zoelle (data/ds1_301_hs4.csv). Anteil der HTS8-Positionen einer HS4-Gruppe auf
 # den Listen 1 und 2 (25 % ab Juli/August 2018) und Erhoehung in der Ueberpruefung 2024.
