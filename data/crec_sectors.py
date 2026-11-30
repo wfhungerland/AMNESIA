@@ -65,7 +65,7 @@ cr = pd.read_csv(D / "population_crossovers.csv", dtype={"code": str})
 cr = cr[cr.challenger == "CN"].copy()
 cr["sector"] = [fine_of(d, c) for d, c in zip(cr.data, cr.code)]
 reg = pd.read_csv(D / "broad_register.csv", dtype=str)
-reg = reg[reg.target.str.contains("CN") & (reg.instrument_id != "B-20")]
+reg = reg[reg.target.str.contains("CN") & (reg.instrument_id != "B-20") & (reg.reach.astype(int) >= 4)]
 pw = pd.read_csv(D / "population_weight.csv", dtype={"code": str})
 pw = pw[pw.challenger == "CN"].copy()
 pw["sector"] = [fine_of(d, c) for d, c in zip(pw.data, pw.code)]

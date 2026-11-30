@@ -104,7 +104,7 @@ def main():
     cr = cr[(cr.challenger == "JP") & (cr.data == "s1")].copy()
     cr["sector"] = cr.code.map(jp_fine_of)
     reg = pd.read_csv(D / "broad_register.csv", dtype=str)
-    reg = reg[reg.target.str.contains("JP")]
+    reg = reg[reg.target.str.contains("JP") & (reg.reach.astype(int) >= 4)]
     T = []
     for k in JP_FINE:
         z = cr[cr.sector == k]

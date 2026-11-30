@@ -81,7 +81,7 @@ def main():
     cr = cr[cr.challenger == "KR"].copy()
     cr["sector"] = [kr_of(d, c) for d, c in zip(cr.data, cr.code)]
     reg = pd.read_csv(D / "broad_register.csv", dtype=str)
-    reg = reg[reg.target.str.contains("KR")]
+    reg = reg[reg.target.str.contains("KR") & (reg.reach.astype(int) >= 4)]
     T = []
     for k in KR:
         z = cr[cr.sector == k]
