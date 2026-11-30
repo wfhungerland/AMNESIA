@@ -17,14 +17,17 @@ run population_test.py; run population_panel.py; run population_employment.py
 # Congressional Record (Table 4 panel B, Appendix I)
 run crec_salience.py; run crec_sectors.py; run crec_controls.py
 run crecb_salience.py; run crecb_korea.py; run crecb_share.py; run crecb_controls.py; run sector_prior.py; run coder2_models.py
+run crecb_days_boot.py
 # Further cases, alignment, conditionality (Appendices G, H)
 run cases_test.py; run geopolitics.py; run conditionality.py
 run register_recode.py
 run robust_broad.py; run robust_measure.py; run robust_form.py; run robust_disadvantage.py
+run robust_wild.py; run robust_homemarket.py; run robust_adjustment.py; run cases_breadth_overlap.py
 python3 data/register_sweep_textiles_check.py data/population_panel.csv > data/register_sweep_textiles_check.txt
 python3 data/register_sweep_selection.py data/population_panel.csv > data/register_sweep_selection.txt
 # Sequence and business-cycle tests (Section 4, Appendix C)
 run tests_sequence.py; run tests_cycle.py
 run tests_initiation.py; run tests_robust_timing.py
+run tests_timing_sample.py; run tests_hansard_breaks.py
 # Figures
 python3 manuscript/figures/fig_story.py; python3 manuscript/figures/fig_e1.py; python3 manuscript/figures/fig_e2_crec.py

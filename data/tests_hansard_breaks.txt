@@ -1,0 +1,9 @@
+(1) sup-F one break: F=32.0 at 1871; block-bootstrap p=0.0126; Andrews 5% critical value 8.85
+(2) full filter (14380 debates): one break [1871], two breaks [1871, 1894]
+    without 'trade' (2659 debates leave): one break [1871], two breaks [1869, 1894]
+    without 'import' (630 debates leave): one break [1871], two breaks [1871, 1896]
+    without 'export' (205 debates leave): one break [1883], two breaks [1871, 1894]
+    without 'iron' (94 debates leave): one break [1883], two breaks [1862, 1883]
+    without 'coal' (955 debates leave): one break [1883], two breaks [1871, 1894]
+    leave-one-stem-out over 35 stems: single break in [1871, 1883]; pairs [(1862, 1883), (1869, 1894), (1871, 1894), (1871, 1896)]
+    narrow core filter (9578 debates): one break [1883], two breaks [1862, 1883]

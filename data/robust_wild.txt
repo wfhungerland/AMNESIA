@@ -1,0 +1,9 @@
+Japan and Korea, SITC Rev. 1, textiles excluded: N=532, starts=21, 25 divisions, 147 measure clusters (1 of them with more than one group)
+log export ratio, at given challenger exports and US imports; clusters=div (G=25): per doubling +33%, score t=1.26, wild bootstrap p two-sided=0.226, one-sided=0.113
+log export ratio, at given challenger exports and US imports; clusters=measure (G=147): per doubling +33%, score t=1.31, wild bootstrap p two-sided=0.129, one-sided=0.064
+challenger-only ratio (US exports at base), at given US imports; clusters=div (G=25): per doubling +22%, score t=0.99, wild bootstrap p two-sided=0.435, one-sided=0.217
+challenger-only ratio (US exports at base), at given US imports; clusters=measure (G=147): per doubling +22%, score t=1.00, wild bootstrap p two-sided=0.437, one-sided=0.218
+without SITC 67 (iron and steel; N=505, starts=6): log export ratio; clusters=div (G=24): per doubling +38%, score t=1.20, p two-sided=0.255, one-sided=0.129
+without SITC 67 (iron and steel; N=505, starts=6): log export ratio; clusters=measure (G=146): per doubling +38%, score t=1.33, p two-sided=0.197, one-sided=0.098
+without SITC 67 (iron and steel; N=505, starts=6): challenger-only ratio; clusters=div (G=24): per doubling -3%, score t=-0.17, p two-sided=0.877, one-sided=0.559
+without SITC 67 (iron and steel; N=505, starts=6): challenger-only ratio; clusters=measure (G=146): per doubling -3%, score t=-0.13, p two-sided=0.898, one-sided=0.546

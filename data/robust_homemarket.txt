@@ -1,0 +1,4 @@
+Shipments matched for 0.972 of group-years at risk (20 of 21 starts); median import penetration 0.237%
+(1) log export ratio, main specification, same sample (N=518, starts=20): lr per doubling +32% (+14% to +53%), p=0.000
+(2) log import penetration of the US market, at given challenger exports (N=518, starts=20): lip per doubling +20% (-0% to +45%), p=0.056
+(3) both (N=518, starts=20): lr per doubling +24% (+1% to +52%), p=0.041; lip per doubling +11% (-12% to +40%), p=0.377

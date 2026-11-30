@@ -1,0 +1,7 @@
+Displaced groups with NBER-CES data: 56 of 59; with a broad measure within ten years: 11
+TFP, annual log change, ten years after the crossover: with measure -0.00%, without +0.63% (n=11/45); difference -0.63 points, two-sided p=0.216
+TFP, annual log change, after minus before: with measure -0.17%, without +0.38% (n=11/45); difference -0.56 points, two-sided p=0.440
+real shipments, annual log change, ten years after the crossover: with measure -1.38%, without +1.63% (n=11/45); difference -3.01 points, two-sided p=0.010
+real shipments, annual log change, after minus before: with measure -0.70%, without -0.34% (n=11/45); difference -0.36 points, two-sided p=0.838
+employment, annual log change, ten years after the crossover: with measure -3.52%, without -0.85% (n=11/45); difference -2.68 points, two-sided p=0.005
+employment, annual log change, after minus before: with measure -1.54%, without -0.36% (n=11/45); difference -1.18 points, two-sided p=0.427
