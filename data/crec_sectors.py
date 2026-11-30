@@ -144,7 +144,8 @@ up = (A.voice_post > A.voice_pre).sum()
 out.append(f"   voice nach > voice vor in {up} von {A[['voice_pre','voice_post']].dropna().shape[0]} Sektoren")
 
 # Test B: Auswahl. Haben Sektoren mit spaeterer breiter Massnahme mehr Aufmerksamkeit?
-for col in ["voice_2001_2017", "voice_pre", "voice_post", "china_linked_1995_2025", "l_m_us_mean", "l_emp_mean"]:
+for col in ["voice_2001_2017", "voice_pre", "voice_post", "china_linked_1995_2025", "debates_1995_2025", "linked_share_after",
+            "l_m_us_mean", "l_emp_mean"]:
     obs, p, k, n0 = perm_p(T[col], T.measure)
     out.append(f"Test B {col}: Mittel mit Massnahme {T[T.measure][col].mean():.2f} (n={k}), ohne {T[~T.measure][col].mean():.2f} "
                f"(n={n0}); Differenz {obs:+.2f}, exakter Permutationstest einseitig p = {p:.3f}")
