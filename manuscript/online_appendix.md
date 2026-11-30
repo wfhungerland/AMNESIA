@@ -201,6 +201,8 @@ Five of 41 responses come before the milestone of their sector. Four of the five
 **Business cycle.** The business cycle does not appear to explain the sequence. Temporary trade barriers rise in downturns (Bown and Crowley 2013a). If milestones coincided with recessions, the sequence could reflect the cycle. We measure the incumbent's output gap as the deviation of log real GDP from its long-run trend. The trend comes from a Hodrick-Prescott filter, a standard smoothing method (λ = 100; Bolt and van Zanden 2024). Of the 39 responses with data, 38 per cent fall in years with a negative output gap. Of all years in the case windows, 45 per cent do. For binding responses the shares are 39 and 45 per cent (`data/tests_cycle.py`, `data/tests_cycle.txt`).
 
 **Export crossover instead of milestone.** Under the export crossover, 28 of the 41 responses follow the crossover. Another 3 cannot be placed, because only an upper bound exists for the crossover. These are British responses of 1885-1896; the export lead in chemicals is first documented in 1899. A further 9 cannot be classified, because the export data do not measure the contested product. DRAM chips cannot be separated from logic chips in SITC 776, the group for all semiconductors in the Standard International Trade Classification, and China's exports of integrated circuits consist largely of assembled foreign chips. One response comes before the crossover. It is the EU's countervailing duties on Chinese battery-electric vehicles of October 2024. They score IR 3 after the second coding of Section A.4 and IR 4 in the first coding. The EU imposed them while Chinese electric-car exports were still below German exports (32.0 against 41.1 billion US dollars in 2024). Chinese exports had passed American ones in 2021, three years before the American tariff increase. Each rule thus produces one exception, in a different sector. Under the milestone it is the export controls on advanced chips. Under the crossover it is the EU duties on electric cars.
+**Samples.** The timing tests do not depend on the German case (`data/tests_timing_sample.py`). Without Germany, 28 of 33 responses come after the milestone; the window test gives 5 before and 25 after (p = 0.0002) and the placebo p = 0.030; for binding responses p = 0.010. Without Britain's tariff of 1932 (R-DE-06), the placebo gives p = 0.024, and 0.012 for binding responses.
+
 # D. Registers, population and control group
 
 ## D.1 Trade remedies
@@ -318,6 +320,24 @@ Rate ratios with 95 per cent intervals. Shifted years: the start year moved by �
 
 p-values in brackets. Models (1) to (5) and (10) to (12) include year × challenger effects and use the 531 group-years in year cells with a start; all models have 21 starts. Textile groups (SITC 65, 84) are left out.
 
+**Inference with few clusters.** The 21 starts come from eight measures in 25 SITC divisions. Conventional cluster-robust errors over-reject in this setting. Table D.6 reports a wild score bootstrap (Kline and Santos 2012): the model is fitted under the null, the score of the tested term is summed by cluster and re-weighted with Webb six-point weights in 9,999 draws (`data/robust_wild.py`, `data/robust_wild.txt`). Two cluster definitions are used: SITC divisions, and groups linked by a common broad measure (147 clusters; one of them joins the groups linked through shared measures, the others are single groups). Most of the score comes from SITC 67, iron and steel: 12.5 of a total of 17.2.
+
+**Table D.6. Wild score bootstrap for the gradient** (Japan and Korea, textiles excluded, 532 group-years, 21 starts)
+
+| Term | Per doubling | Clusters | Score t | p, one-sided | p, two-sided |
+|---|---|---|---|---|---|
+| Log export ratio, at given challenger exports and US imports | +33% | divisions (25) | 1.26 | 0.113 | 0.226 |
+| | | measure clusters (147) | 1.31 | 0.064 | 0.129 |
+| Challenger-only ratio (US exports at base), at given US imports | +22% | divisions (25) | 0.99 | 0.217 | 0.435 |
+| | | measure clusters (147) | 1.00 | 0.218 | 0.437 |
+| Log export ratio, without SITC 67 (6 starts) | +38% | divisions (24) | 1.20 | 0.129 | 0.255 |
+| | | measure clusters (146) | 1.33 | 0.098 | 0.197 |
+
+**The American home market.** Import penetration of the US market by the challenger (US imports from the challenger over US shipments of the group; NBER-CES shipments allocated to SITC groups as for employment) predicts broad measures less well than the world-export ratio (`data/robust_homemarket.py`). On the 518 group-years with shipment data (20 starts), the export ratio gives +32 per cent per doubling (14 to 53 per cent), import penetration alone +20 per cent (0 to 45 per cent; p = 0.056). Entered together, the export ratio keeps its effect (+24 per cent, p = 0.041) and import penetration does not (+11 per cent, p = 0.38). Errors are clustered by division. With year × challenger effects, the log export ratio equals the log of the challenger's revealed comparative advantage relative to the United States (Balassa), because the two countries' total exports are absorbed by the effects.
+
+**Adjustment in the protected industries.** For 56 of the 59 displaced groups outside textiles, NBER-CES industries are mapped to the group and weighted by shipments (`data/robust_adjustment.py`). In the ten years after the crossover, the 11 groups with a broad measure lost employment at 3.5 per cent a year, against 0.9 per cent in the 45 without (two-sided permutation p = 0.005), and real shipments at 1.4 per cent a year against a gain of 1.6 per cent (p = 0.010). TFP grew by 0.0 against 0.6 per cent a year (p = 0.22). Relative to each group's trend in the five years before the crossover, none of the three differs (employment −1.5 against −0.4 points, p = 0.43; shipments p = 0.84; TFP p = 0.44). Broad measures thus went to industries that were already shrinking, and did not measurably change their path.
+
+
 ## D.5 Imports and employment
 
 Product duties rise with imports from the challenger. Broad measures show no clear pattern. We split displaced groups into thirds by US imports from the challenger in the crossover year. Across these thirds, the share with an AD or CVD case within five years of the crossover is 0.01, 0.11 and 0.30 (N = 228). The share with a broad measure within ten years is 0.30, 0.16 and 0.15 (Japan and Korea outside textiles, N = 59; `data/population_weight.csv`).
@@ -343,7 +363,7 @@ Brackets: 95 per cent Wilson intervals.
 
 ![Figure E.1. Mentions of Germany per 100,000 words of British economic debate, 1850-1914 (annual and five-year moving average).](figures/fig_e1_hansard.pdf){width=90%}
 
-Parliamentary attention to Germany roughly triples after the steel milestone of 1893 and stays high through the Tariff Reform campaign. Before 1870, Germany appears in economic debates mostly as a trading partner or transit route, rather than as a competitor. The debates on trade with Russia during the Crimean War are an example. A structural-break search dates the shifts without imposing break dates in advance. It uses log(1 + mentions per 100,000 words). The single best break falls in 1871. When two breaks are allowed, they fall in 1871 and 1894, one year after the dye and the steel milestones. The Bayesian information criterion (BIC), which trades fit against the number of breaks, prefers one break over none by a wide margin (`data/tests_sequence.py`).
+Parliamentary attention to Germany roughly triples after the steel milestone of 1893 and stays high through the Tariff Reform campaign. Before 1870, Germany appears in economic debates mostly as a trading partner or transit route, rather than as a competitor. The debates on trade with Russia during the Crimean War are an example. A structural-break search dates the shifts without imposing break dates in advance. It uses log(1 + mentions per 100,000 words). The single best break falls in 1871. When two breaks are allowed, they fall in 1871 and 1894. The Bayesian information criterion (BIC), which trades fit against the number of breaks, prefers one break over none by a wide margin (`data/tests_sequence.py`). A sup-F test for one break in the mean (15 per cent trimming) gives F = 32.0, above the Andrews (1993) 5 per cent critical value of 8.85; a moving-block bootstrap under the null (block length five years, 9,999 draws) gives p = 0.013 (`data/tests_hansard_breaks.py`). The date is less stable than the break itself. Dropping each of the 35 stems of the title filter in turn moves the single break to 1883 in three cases (export, iron, coal), and a narrow filter of trade-policy stems gives 1883 for one break and 1862 and 1883 for two. The level of attention rises significantly between 1850 and 1914, but the data do not pin the rise to a particular milestone.
 
 Two qualifications apply. First, the rise after 1871 is modest in level, and the large increase comes after 1894. Second, the competition indicator differs little between the 1850s and 1860s and the 1870s and 1880s. Its early annual values also rest on very few debates. The record therefore appears to support the ordering, with attention following displacement. It dates the escalation, however, to the second and broader milestone.
 
@@ -569,6 +589,8 @@ Sector volume: mentions of the sector terms per million words of all sampled day
 Volume may also reflect earlier protection of the sector (`data/sector_prior.py`, `data/sector_prior.txt`). Three Korean sectors had already drawn a broad measure against Japan before Korea's crossover: textiles, television sets and steel. With an indicator for them, the volume coefficient falls from 0.20 to 0.15 (permutation p = 0.042). Without textiles it is 0.20 (p = 0.005). Without textiles and steel it is 0.17 (p = 0.021). Without all three previously protected sectors it is 0.14 (p = 0.043). For Japan the register holds no earlier challenger. Earlier protection against other suppliers is therefore not captured.
 
 **Limits of the congressional measures.** The congressional measures have four limits. First, the sample of days is small for sector counts in single years. Second, the text layer of the bound Record contains OCR errors and runs adjacent columns together, which blurs the 30-word window. The noise does not appear to rise over time, however. The share of 20 common English function words in all word tokens is similar in 1958, 1970 and 1985 (0.32, 0.30 and 0.30). Each year uses five sampled days, with 0.9 to 1.6 million words per year (`data/crecb_ocr_check.py`). Third, the title filter of the daily Record misses most economic discussion of China (G.1). Fourth, the measures count attention, not lobbying or votes.
+**Sampling error.** The sector volumes of 1955-1994 rest on 20 sampled sitting days per year. Redrawing the days of each year with replacement (1,000 draws; `data/crecb_days_boot.py`) and recomputing the volumes five years before the crossover gives a ratio of the two group means of 6.4 (95 per cent 4.4 to 9.0) for Japan and 5.6 (4.9 to 6.2) for Korea. The exact permutation p-value has a median of 0.007 and 0.006 and stays below 0.05 in every draw. Two Korean sectors whose window lies after 1994 (washing machines, telecom equipment) come from the full daily Record and keep their published values.
+
 ## G.3 What legislators remember: America's own protection in complaints about challengers
 
 **Search.** The govinfo full-text search of the daily Congressional Record (collection CREC), 1994-2025, selects granules that name Japan, Korea or China and a trade complaint (dumping, unfair trade, trade deficit, unfair competition, trade barriers, tariff or tariffs): 6,011 distinct granules. The API reports 6,013 because two 2025 granules are listed twice. Of these, 748 also contain a term that could recall America's own past protection: infant industry or industries; Alexander Hamilton with tariff, protection or manufactures; Henry Clay with tariff or the American System; "our own history" or "when we were" with tariff or protection (`data/amnesia_crec_tight.py`). The search matches within a whole granule, not a passage.
@@ -603,6 +625,8 @@ We use world exports by reporter from UN Comtrade in three classifications. Thes
 | Hong Kong | SITC 1 | 0.020 (1988) | 0.022 (1987) |
 | Thailand | HS | 0.014 (2023) | 0.016 (2022) |
 | Brazil | SITC 1 / HS | 0.007 (1984), 0.008 (2023) | 0.011 (2013) |
+
+**Classification overlaps.** Fig. 3 of the paper splices SITC Revision 1 (to 1991), Revision 3 (1992-2007) and HS four-digit headings (from 2008). In the overlap years of SITC Revisions 1 and 3 (1992-1999) the two give similar shares for Korea and Taiwan, within 0.9 points. For Taiwan, HS gives 2.9 against 7.1 per cent in 2008 and 6.2 against 7.1 per cent in 2009. For China, HS gives lower shares than SITC Revision 3: 28.0 against 34.5 per cent in 2008 and 30.7 against 42.2 per cent in 2009 (`data/cases_breadth_overlap.py`). The HS share of 45 per cent in 2018 is therefore, if anything, low relative to the SITC series used for Japan.
 
 ## H.2 Register extension
 
@@ -825,6 +849,8 @@ Acemoglu, D., Aghion, P. and Zilibotti, F. (2006) 'Distance to frontier, selecti
 
 Adams, W. (1979) 'Import restraints and industrial performance: the dilemma of protectionism', *Michigan Yearbook of International Legal Studies* (now *Michigan Journal of International Law*), 1(1), pp. 34-52.
 
+Andrews, D. W. K. (1993) 'Tests for parameter instability and structural change with unknown change point', *Econometrica*, 61(4), pp. 821-856.
+
 Bailey, M. A., Strezhnev, A. and Voeten, E. (2017) 'Estimating dynamic state preferences from United Nations voting data', *Journal of Conflict Resolution*, 61(2), pp. 430-456.
 
 Ballinger, R. A. (1978) *A History of Sugar Marketing Through 1974*. Agricultural Economic Report No. 382. Washington, DC: US Department of Agriculture, Economics, Statistics, and Cooperatives Service, March.
@@ -878,6 +904,8 @@ Irwin, D. A. (1996) 'Trade policies and the semiconductor industry', in A. O. Kr
 Kane, M. (2024) 'Top all-electric car OEMs by sales in Q4 and 2023: Tesla vs. BYD', *InsideEVs*, 16 January. Available at: https://insideevs.com/news/704678/top-electric-car-oems-sales-2023q4-tesla-byd/ (Accessed: 25 November 2026).
 
 Kentikelenis, A. E., Stubbs, T. H. and King, L. P. (2016) 'IMF conditionality and development policy space, 1985-2014', *Review of International Political Economy*, 23(4), pp. 543-582.
+
+Kline, P. and Santos, A. (2012) 'A score based approach to wild bootstrap inference', *Journal of Econometric Methods*, 1(1), pp. 23-41.
 
 Kocka, J. (1971) 'Family and bureaucracy in German industrial management, 1850-1914: Siemens in comparative perspective', *Business History Review*, 45(2), pp. 133-156. doi:10.2307/3113099.
 
