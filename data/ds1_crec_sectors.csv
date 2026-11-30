@@ -2732,6 +2732,7 @@ year,granule,sector,sector_words,china_near
 2019,CREC-2019-07-16-pt1-PgS4840-3,cars,4,False
 2019,CREC-2019-10-29-pt1-PgS6206-5,cars,4,True
 2019,CREC-2019-10-29-pt1-PgS6206-5,computers,3,False
+2019,CREC-2019-10-29-pt1-PgS6219-2,telecom,24,True
 2019,CREC-2019-11-12-pt1-PgS6510,glass_ceramics,3,False
 2019,CREC-2019-11-12-pt1-PgS6511-2,textiles_apparel,3,False
 2019,CREC-2019-11-12-pt1-PgS6511-2,toys,3,False
