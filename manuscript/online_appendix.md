@@ -225,7 +225,7 @@ Only a minority of displaced groups drew a targeted broad measure within ten yea
 | Korea | SITC Rev. 1 | 25 | 1968-1992 | 0.36 (0.20 of 20 outside textiles) | 0.36 |
 | Korea | SITC Rev. 3 | 13 | 1997-2009 | 0.00 | 0.00 |
 | China | SITC Rev. 3 | 70 | 1993-2009 | 0.16 | 0.03 |
-| China | HS four-digit | 242 | 2009-2023 | 0.74 | 0.01 |
+| China | HS four-digit | 242 | 2009-2023 | 0.74 | 0.00 |
 
 ## D.4 Control group
 
@@ -236,7 +236,7 @@ A panel of groups compares how often measures start before and after the crossov
 | Outcome | Sample | Rate per 100 group-years, before / after | Rate ratio (95 % interval) |
 |---|---|---|---|
 | Start of targeted broad instrument (to first hit) | Japan and Korea, SITC Rev. 1 without textiles, 1962-1999 | 0.18 / 0.99 | 5.35 (2.13-13.41) |
-| same, without Section 301 tariffs | China, 1992-2023 | 0.02 / 0.04 | 1.20 (0.12-11.89) |
+| same, without Section 301 tariffs | China, 1992-2023 | 0.02 / 0.02 | 0.52 (0.04-6.35) |
 | New US AD/CVD case | all, 1988-2015, controlling for export size | 3.38 / 6.48 | 1.10 (0.75-1.60) |
 | same | all, without size control | 3.38 / 6.48 | 1.97 (1.37-2.82) |
 | same | Japan, SITC Rev. 1, with size control | 3.62 / 12.00 | 2.01 (1.10-3.68) |

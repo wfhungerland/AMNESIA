@@ -7,7 +7,7 @@ KR_s3: 156 Gruppen, davon verdraengt 32; Jahre 1992-2009
 
 (a) Beginn gezielter breiter Massnahmen, Gruppen bis zum ersten Treffer
 JP und KR, SITC Rev. 1, 1962-1999: je 100 Gruppenjahre vor 0.47 (21 Ereignisse, 4481 Gj.), nach 1.13 (15, 1322); IRR 3.50 (95 % KI 1.68-7.28), p=0.001
-CN ohne 301-Zoelle (s3 und hs4): je 100 Gruppenjahre vor 0.02 (1 Ereignisse, 5834 Gj.), nach 0.04 (4, 9098); IRR 1.20 (95 % KI 0.12-11.90), p=0.878
+CN ohne 301-Zoelle (s3 und hs4): je 100 Gruppenjahre vor 0.02 (1 Ereignisse, 5834 Gj.), nach 0.02 (2, 9108); IRR 0.52 (95 % KI 0.04-6.35), p=0.612
 CN hs4, 301-Zoelle 2018: erfasst 813 von 813 Gruppen; davon verdraengt 609 von 609, nicht verdraengt 204 von 204
 
 (b) Neue US-AD/CVD-Verfahren gegen den Aufsteiger, 1988-2015
