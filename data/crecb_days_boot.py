@@ -3,7 +3,8 @@
 The test compares mentions of sector words per million words in the five years before the export crossover between
 displaced sectors with and without a later broad measure (data/crecb_share.py; Table 6). The 1955-1994 measure rests
 on 20 sampled sitting days per year. This script counts sector words by day, redraws 20 days per year with
-replacement (1,000 draws) and recomputes the volumes, the ratio of the two group means and the exact one-sided
+replacement (1,000 draws; sectors whose pre-crossover window lies after 1994 come from the
+full daily Record and keep their published value) and recomputes the volumes, the ratio of the two group means and the exact one-sided
 permutation p-value in each draw.
 Day counts are cached in data/ds1_share_sector_days.csv (--rebuild reads all sampled days again).
 Output: data/crecb_days_boot.txt
@@ -60,6 +61,9 @@ def volumes(pick):
             s = sy.loc[(r.challenger, r.sector)]
         except KeyError:
             s = pd.Series(dtype=float)
+        if b > 1994:  # window in the daily Record (1995 onwards), read in full: no sampling error, published value
+            res[(r.challenger, r.sector)] = r.volume_pre
+            continue
         num = s[(s.index >= a) & (s.index <= b)].sum()
         den = wy[(wy.index >= a) & (wy.index <= b)].sum()
         res[(r.challenger, r.sector)] = 1e6 * num / den

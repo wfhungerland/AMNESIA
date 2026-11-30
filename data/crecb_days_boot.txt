@@ -1,0 +1,6 @@
+JP: 800 sampled days; 14 sectors with a pre-crossover volume
+KR: 800 sampled days; 14 sectors with a pre-crossover volume
+JP: recomputed volume_pre with/without 110.6 / 17.4
+KR: recomputed volume_pre with/without 76.4 / 13.8
+JP: ratio of means with/without, bootstrap over days: median 6.4, 95% 4.4-9.0; permutation p median 0.007, share of draws with p<0.05: 1.00
+KR: ratio of means with/without, bootstrap over days: median 5.6, 95% 4.9-6.2; permutation p median 0.006, share of draws with p<0.05: 1.00
