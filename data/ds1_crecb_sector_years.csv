@@ -24,7 +24,7 @@ year,words,sector,japan_near,per_1m
 1977,6161316,textiles,18,2.921
 1978,6699399,textiles,8,1.194
 1979,5928970,textiles,10,1.687
-1980,4436784,textiles,4,0.902
+1980,4415551,textiles,4,0.906
 1981,4722200,textiles,1,0.212
 1982,5588066,textiles,17,3.042
 1983,5439630,textiles,10,1.838
@@ -63,7 +63,7 @@ year,words,sector,japan_near,per_1m
 2016,1222293,textiles,0,0.0
 2017,1225360,textiles,0,0.0
 2018,1258994,textiles,0,0.0
-2019,1735950,textiles,0,0.0
+2019,1737461,textiles,0,0.0
 2020,1068133,textiles,0,0.0
 2021,948587,textiles,0,0.0
 2022,967252,textiles,0,0.0
@@ -95,7 +95,7 @@ year,words,sector,japan_near,per_1m
 1977,6161316,steel,10,1.623
 1978,6699399,steel,37,5.523
 1979,5928970,steel,19,3.205
-1980,4436784,steel,5,1.127
+1980,4415551,steel,5,1.132
 1981,4722200,steel,37,7.835
 1982,5588066,steel,11,1.968
 1983,5439630,steel,77,14.155
@@ -134,7 +134,7 @@ year,words,sector,japan_near,per_1m
 2016,1222293,steel,0,0.0
 2017,1225360,steel,0,0.0
 2018,1258994,steel,0,0.0
-2019,1735950,steel,0,0.0
+2019,1737461,steel,0,0.0
 2020,1068133,steel,0,0.0
 2021,948587,steel,0,0.0
 2022,967252,steel,0,0.0
@@ -166,7 +166,7 @@ year,words,sector,japan_near,per_1m
 1977,6161316,televisions,6,0.974
 1978,6699399,televisions,7,1.045
 1979,5928970,televisions,9,1.518
-1980,4436784,televisions,5,1.127
+1980,4415551,televisions,5,1.132
 1981,4722200,televisions,11,2.329
 1982,5588066,televisions,7,1.253
 1983,5439630,televisions,2,0.368
@@ -205,7 +205,7 @@ year,words,sector,japan_near,per_1m
 2016,1222293,televisions,0,0.0
 2017,1225360,televisions,0,0.0
 2018,1258994,televisions,0,0.0
-2019,1735950,televisions,0,0.0
+2019,1737461,televisions,0,0.0
 2020,1068133,televisions,0,0.0
 2021,948587,televisions,0,0.0
 2022,967252,televisions,0,0.0
@@ -237,7 +237,7 @@ year,words,sector,japan_near,per_1m
 1977,6161316,cars,2,0.325
 1978,6699399,cars,17,2.538
 1979,5928970,cars,9,1.518
-1980,4436784,cars,53,11.946
+1980,4415551,cars,53,12.003
 1981,4722200,cars,78,16.518
 1982,5588066,cars,29,5.19
 1983,5439630,cars,67,12.317
@@ -276,7 +276,7 @@ year,words,sector,japan_near,per_1m
 2016,1222293,cars,0,0.0
 2017,1225360,cars,2,1.632
 2018,1258994,cars,0,0.0
-2019,1735950,cars,0,0.0
+2019,1737461,cars,0,0.0
 2020,1068133,cars,0,0.0
 2021,948587,cars,0,0.0
 2022,967252,cars,0,0.0
@@ -308,7 +308,7 @@ year,words,sector,japan_near,per_1m
 1977,6161316,semiconductors,1,0.162
 1978,6699399,semiconductors,10,1.493
 1979,5928970,semiconductors,1,0.169
-1980,4436784,semiconductors,0,0.0
+1980,4415551,semiconductors,0,0.0
 1981,4722200,semiconductors,8,1.694
 1982,5588066,semiconductors,2,0.358
 1983,5439630,semiconductors,18,3.309
@@ -347,7 +347,7 @@ year,words,sector,japan_near,per_1m
 2016,1222293,semiconductors,0,0.0
 2017,1225360,semiconductors,0,0.0
 2018,1258994,semiconductors,0,0.0
-2019,1735950,semiconductors,0,0.0
+2019,1737461,semiconductors,0,0.0
 2020,1068133,semiconductors,0,0.0
 2021,948587,semiconductors,0,0.0
 2022,967252,semiconductors,0,0.0
@@ -379,7 +379,7 @@ year,words,sector,japan_near,per_1m
 1977,6161316,machine_tools,0,0.0
 1978,6699399,machine_tools,5,0.746
 1979,5928970,machine_tools,0,0.0
-1980,4436784,machine_tools,3,0.676
+1980,4415551,machine_tools,3,0.679
 1981,4722200,machine_tools,1,0.212
 1982,5588066,machine_tools,2,0.358
 1983,5439630,machine_tools,0,0.0
@@ -418,7 +418,7 @@ year,words,sector,japan_near,per_1m
 2016,1222293,machine_tools,0,0.0
 2017,1225360,machine_tools,0,0.0
 2018,1258994,machine_tools,0,0.0
-2019,1735950,machine_tools,0,0.0
+2019,1737461,machine_tools,0,0.0
 2020,1068133,machine_tools,0,0.0
 2021,948587,machine_tools,0,0.0
 2022,967252,machine_tools,0,0.0
@@ -450,7 +450,7 @@ year,words,sector,japan_near,per_1m
 1977,6161316,ships,0,0.0
 1978,6699399,ships,4,0.597
 1979,5928970,ships,2,0.337
-1980,4436784,ships,2,0.451
+1980,4415551,ships,2,0.453
 1981,4722200,ships,2,0.424
 1982,5588066,ships,1,0.179
 1983,5439630,ships,4,0.735
@@ -489,7 +489,7 @@ year,words,sector,japan_near,per_1m
 2016,1222293,ships,0,0.0
 2017,1225360,ships,0,0.0
 2018,1258994,ships,2,1.589
-2019,1735950,ships,0,0.0
+2019,1737461,ships,0,0.0
 2020,1068133,ships,0,0.0
 2021,948587,ships,0,0.0
 2022,967252,ships,0,0.0
@@ -521,7 +521,7 @@ year,words,sector,japan_near,per_1m
 1977,6161316,footwear,1,0.162
 1978,6699399,footwear,1,0.149
 1979,5928970,footwear,5,0.843
-1980,4436784,footwear,0,0.0
+1980,4415551,footwear,0,0.0
 1981,4722200,footwear,0,0.0
 1982,5588066,footwear,0,0.0
 1983,5439630,footwear,0,0.0
@@ -560,7 +560,7 @@ year,words,sector,japan_near,per_1m
 2016,1222293,footwear,0,0.0
 2017,1225360,footwear,0,0.0
 2018,1258994,footwear,0,0.0
-2019,1735950,footwear,0,0.0
+2019,1737461,footwear,0,0.0
 2020,1068133,footwear,0,0.0
 2021,948587,footwear,0,0.0
 2022,967252,footwear,0,0.0
@@ -592,7 +592,7 @@ year,words,sector,japan_near,per_1m
 1977,6161316,cameras,0,0.0
 1978,6699399,cameras,0,0.0
 1979,5928970,cameras,1,0.169
-1980,4436784,cameras,2,0.451
+1980,4415551,cameras,2,0.453
 1981,4722200,cameras,4,0.847
 1982,5588066,cameras,1,0.179
 1983,5439630,cameras,0,0.0
@@ -631,7 +631,7 @@ year,words,sector,japan_near,per_1m
 2016,1222293,cameras,0,0.0
 2017,1225360,cameras,0,0.0
 2018,1258994,cameras,0,0.0
-2019,1735950,cameras,0,0.0
+2019,1737461,cameras,0,0.0
 2020,1068133,cameras,0,0.0
 2021,948587,cameras,0,0.0
 2022,967252,cameras,0,0.0
@@ -663,7 +663,7 @@ year,words,sector,japan_near,per_1m
 1977,6161316,toys,0,0.0
 1978,6699399,toys,4,0.597
 1979,5928970,toys,0,0.0
-1980,4436784,toys,0,0.0
+1980,4415551,toys,0,0.0
 1981,4722200,toys,1,0.212
 1982,5588066,toys,0,0.0
 1983,5439630,toys,0,0.0
@@ -702,7 +702,7 @@ year,words,sector,japan_near,per_1m
 2016,1222293,toys,0,0.0
 2017,1225360,toys,0,0.0
 2018,1258994,toys,0,0.0
-2019,1735950,toys,0,0.0
+2019,1737461,toys,0,0.0
 2020,1068133,toys,0,0.0
 2021,948587,toys,0,0.0
 2022,967252,toys,0,0.0
@@ -734,7 +734,7 @@ year,words,sector,japan_near,per_1m
 1977,6161316,glass_ceramics,0,0.0
 1978,6699399,glass_ceramics,0,0.0
 1979,5928970,glass_ceramics,0,0.0
-1980,4436784,glass_ceramics,3,0.676
+1980,4415551,glass_ceramics,3,0.679
 1981,4722200,glass_ceramics,4,0.847
 1982,5588066,glass_ceramics,0,0.0
 1983,5439630,glass_ceramics,6,1.103
@@ -773,7 +773,7 @@ year,words,sector,japan_near,per_1m
 2016,1222293,glass_ceramics,0,0.0
 2017,1225360,glass_ceramics,0,0.0
 2018,1258994,glass_ceramics,0,0.0
-2019,1735950,glass_ceramics,0,0.0
+2019,1737461,glass_ceramics,0,0.0
 2020,1068133,glass_ceramics,0,0.0
 2021,948587,glass_ceramics,0,0.0
 2022,967252,glass_ceramics,0,0.0
@@ -805,7 +805,7 @@ year,words,sector,japan_near,per_1m
 1977,6161316,bearings,0,0.0
 1978,6699399,bearings,0,0.0
 1979,5928970,bearings,0,0.0
-1980,4436784,bearings,1,0.225
+1980,4415551,bearings,1,0.226
 1981,4722200,bearings,0,0.0
 1982,5588066,bearings,0,0.0
 1983,5439630,bearings,0,0.0
@@ -844,7 +844,7 @@ year,words,sector,japan_near,per_1m
 2016,1222293,bearings,0,0.0
 2017,1225360,bearings,0,0.0
 2018,1258994,bearings,0,0.0
-2019,1735950,bearings,0,0.0
+2019,1737461,bearings,0,0.0
 2020,1068133,bearings,0,0.0
 2021,948587,bearings,0,0.0
 2022,967252,bearings,0,0.0
@@ -876,7 +876,7 @@ year,words,sector,japan_near,per_1m
 1977,6161316,tires,1,0.162
 1978,6699399,tires,2,0.299
 1979,5928970,tires,0,0.0
-1980,4436784,tires,1,0.225
+1980,4415551,tires,1,0.226
 1981,4722200,tires,3,0.635
 1982,5588066,tires,0,0.0
 1983,5439630,tires,0,0.0
@@ -915,7 +915,7 @@ year,words,sector,japan_near,per_1m
 2016,1222293,tires,0,0.0
 2017,1225360,tires,1,0.816
 2018,1258994,tires,0,0.0
-2019,1735950,tires,0,0.0
+2019,1737461,tires,0,0.0
 2020,1068133,tires,0,0.0
 2021,948587,tires,0,0.0
 2022,967252,tires,0,0.0
@@ -947,7 +947,7 @@ year,words,sector,japan_near,per_1m
 1977,6161316,plywood,0,0.0
 1978,6699399,plywood,0,0.0
 1979,5928970,plywood,3,0.506
-1980,4436784,plywood,0,0.0
+1980,4415551,plywood,0,0.0
 1981,4722200,plywood,0,0.0
 1982,5588066,plywood,0,0.0
 1983,5439630,plywood,0,0.0
@@ -986,7 +986,7 @@ year,words,sector,japan_near,per_1m
 2016,1222293,plywood,0,0.0
 2017,1225360,plywood,1,0.816
 2018,1258994,plywood,0,0.0
-2019,1735950,plywood,0,0.0
+2019,1737461,plywood,0,0.0
 2020,1068133,plywood,0,0.0
 2021,948587,plywood,0,0.0
 2022,967252,plywood,0,0.0

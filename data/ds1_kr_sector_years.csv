@@ -24,7 +24,7 @@ year,words,sector,korea_near
 1977,6161083,textiles,3
 1978,6699216,textiles,11
 1979,5928850,textiles,7
-1980,4436726,textiles,1
+1980,4415493,textiles,1
 1981,4722127,textiles,1
 1982,5587977,textiles,2
 1983,5439567,textiles,3
@@ -63,7 +63,7 @@ year,words,sector,korea_near
 2016,1222117,textiles,0
 2017,1224881,textiles,0
 2018,1258919,textiles,0
-2019,1735819,textiles,0
+2019,1737330,textiles,0
 2020,1068048,textiles,0
 2021,948563,textiles,1
 2022,967201,textiles,0
@@ -95,7 +95,7 @@ year,words,sector,korea_near
 1977,6161083,footwear,1
 1978,6699216,footwear,5
 1979,5928850,footwear,2
-1980,4436726,footwear,0
+1980,4415493,footwear,0
 1981,4722127,footwear,0
 1982,5587977,footwear,1
 1983,5439567,footwear,0
@@ -134,7 +134,7 @@ year,words,sector,korea_near
 2016,1222117,footwear,0
 2017,1224881,footwear,0
 2018,1258919,footwear,0
-2019,1735819,footwear,0
+2019,1737330,footwear,0
 2020,1068048,footwear,0
 2021,948563,footwear,0
 2022,967201,footwear,0
@@ -166,7 +166,7 @@ year,words,sector,korea_near
 1977,6161083,televisions,1
 1978,6699216,televisions,0
 1979,5928850,televisions,1
-1980,4436726,televisions,2
+1980,4415493,televisions,2
 1981,4722127,televisions,0
 1982,5587977,televisions,3
 1983,5439567,televisions,2
@@ -205,7 +205,7 @@ year,words,sector,korea_near
 2016,1222117,televisions,0
 2017,1224881,televisions,0
 2018,1258919,televisions,0
-2019,1735819,televisions,0
+2019,1737330,televisions,0
 2020,1068048,televisions,0
 2021,948563,televisions,0
 2022,967201,televisions,0
@@ -237,7 +237,7 @@ year,words,sector,korea_near
 1977,6161083,steel,0
 1978,6699216,steel,1
 1979,5928850,steel,2
-1980,4436726,steel,1
+1980,4415493,steel,1
 1981,4722127,steel,1
 1982,5587977,steel,0
 1983,5439567,steel,9
@@ -276,7 +276,7 @@ year,words,sector,korea_near
 2016,1222117,steel,0
 2017,1224881,steel,0
 2018,1258919,steel,0
-2019,1735819,steel,0
+2019,1737330,steel,0
 2020,1068048,steel,0
 2021,948563,steel,0
 2022,967201,steel,0
@@ -308,7 +308,7 @@ year,words,sector,korea_near
 1977,6161083,washers,0
 1978,6699216,washers,0
 1979,5928850,washers,0
-1980,4436726,washers,0
+1980,4415493,washers,0
 1981,4722127,washers,0
 1982,5587977,washers,0
 1983,5439567,washers,0
@@ -347,7 +347,7 @@ year,words,sector,korea_near
 2016,1222117,washers,0
 2017,1224881,washers,0
 2018,1258919,washers,0
-2019,1735819,washers,0
+2019,1737330,washers,0
 2020,1068048,washers,0
 2021,948563,washers,0
 2022,967201,washers,0
@@ -379,7 +379,7 @@ year,words,sector,korea_near
 1977,6161083,ships,0
 1978,6699216,ships,2
 1979,5928850,ships,1
-1980,4436726,ships,0
+1980,4415493,ships,0
 1981,4722127,ships,1
 1982,5587977,ships,0
 1983,5439567,ships,1
@@ -418,7 +418,7 @@ year,words,sector,korea_near
 2016,1222117,ships,0
 2017,1224881,ships,0
 2018,1258919,ships,2
-2019,1735819,ships,0
+2019,1737330,ships,0
 2020,1068048,ships,0
 2021,948563,ships,0
 2022,967201,ships,0
@@ -450,7 +450,7 @@ year,words,sector,korea_near
 1977,6161083,telecom,0
 1978,6699216,telecom,1
 1979,5928850,telecom,0
-1980,4436726,telecom,13
+1980,4415493,telecom,13
 1981,4722127,telecom,0
 1982,5587977,telecom,0
 1983,5439567,telecom,0
@@ -489,7 +489,7 @@ year,words,sector,korea_near
 2016,1222117,telecom,0
 2017,1224881,telecom,0
 2018,1258919,telecom,0
-2019,1735819,telecom,0
+2019,1737330,telecom,0
 2020,1068048,telecom,0
 2021,948563,telecom,0
 2022,967201,telecom,0
@@ -521,7 +521,7 @@ year,words,sector,korea_near
 1977,6161083,plywood,0
 1978,6699216,plywood,0
 1979,5928850,plywood,0
-1980,4436726,plywood,0
+1980,4415493,plywood,0
 1981,4722127,plywood,0
 1982,5587977,plywood,0
 1983,5439567,plywood,0
@@ -560,7 +560,7 @@ year,words,sector,korea_near
 2016,1222117,plywood,0
 2017,1224881,plywood,0
 2018,1258919,plywood,0
-2019,1735819,plywood,0
+2019,1737330,plywood,0
 2020,1068048,plywood,0
 2021,948563,plywood,0
 2022,967201,plywood,0
@@ -592,7 +592,7 @@ year,words,sector,korea_near
 1977,6161083,leather,0
 1978,6699216,leather,0
 1979,5928850,leather,5
-1980,4436726,leather,2
+1980,4415493,leather,2
 1981,4722127,leather,0
 1982,5587977,leather,0
 1983,5439567,leather,0
@@ -631,7 +631,7 @@ year,words,sector,korea_near
 2016,1222117,leather,0
 2017,1224881,leather,0
 2018,1258919,leather,0
-2019,1735819,leather,0
+2019,1737330,leather,0
 2020,1068048,leather,0
 2021,948563,leather,0
 2022,967201,leather,0
@@ -663,7 +663,7 @@ year,words,sector,korea_near
 1977,6161083,travel_goods,0
 1978,6699216,travel_goods,0
 1979,5928850,travel_goods,0
-1980,4436726,travel_goods,0
+1980,4415493,travel_goods,0
 1981,4722127,travel_goods,0
 1982,5587977,travel_goods,0
 1983,5439567,travel_goods,0
@@ -702,7 +702,7 @@ year,words,sector,korea_near
 2016,1222117,travel_goods,0
 2017,1224881,travel_goods,0
 2018,1258919,travel_goods,0
-2019,1735819,travel_goods,0
+2019,1737330,travel_goods,0
 2020,1068048,travel_goods,0
 2021,948563,travel_goods,0
 2022,967201,travel_goods,0
@@ -734,7 +734,7 @@ year,words,sector,korea_near
 1977,6161083,glass_ceramics,0
 1978,6699216,glass_ceramics,1
 1979,5928850,glass_ceramics,0
-1980,4436726,glass_ceramics,0
+1980,4415493,glass_ceramics,0
 1981,4722127,glass_ceramics,1
 1982,5587977,glass_ceramics,1
 1983,5439567,glass_ceramics,0
@@ -773,7 +773,7 @@ year,words,sector,korea_near
 2016,1222117,glass_ceramics,0
 2017,1224881,glass_ceramics,0
 2018,1258919,glass_ceramics,0
-2019,1735819,glass_ceramics,0
+2019,1737330,glass_ceramics,0
 2020,1068048,glass_ceramics,0
 2021,948563,glass_ceramics,0
 2022,967201,glass_ceramics,0
@@ -805,7 +805,7 @@ year,words,sector,korea_near
 1977,6161083,toys,0
 1978,6699216,toys,0
 1979,5928850,toys,0
-1980,4436726,toys,0
+1980,4415493,toys,0
 1981,4722127,toys,0
 1982,5587977,toys,0
 1983,5439567,toys,0
@@ -844,7 +844,7 @@ year,words,sector,korea_near
 2016,1222117,toys,0
 2017,1224881,toys,0
 2018,1258919,toys,0
-2019,1735819,toys,0
+2019,1737330,toys,0
 2020,1068048,toys,0
 2021,948563,toys,0
 2022,967201,toys,0
@@ -876,7 +876,7 @@ year,words,sector,korea_near
 1977,6161083,metals,0
 1978,6699216,metals,0
 1979,5928850,metals,0
-1980,4436726,metals,0
+1980,4415493,metals,0
 1981,4722127,metals,0
 1982,5587977,metals,0
 1983,5439567,metals,0
@@ -915,7 +915,7 @@ year,words,sector,korea_near
 2016,1222117,metals,0
 2017,1224881,metals,0
 2018,1258919,metals,0
-2019,1735819,metals,0
+2019,1737330,metals,0
 2020,1068048,metals,0
 2021,948563,metals,0
 2022,967201,metals,0
@@ -947,7 +947,7 @@ year,words,sector,korea_near
 1977,6161083,optics,0
 1978,6699216,optics,0
 1979,5928850,optics,0
-1980,4436726,optics,0
+1980,4415493,optics,0
 1981,4722127,optics,0
 1982,5587977,optics,0
 1983,5439567,optics,0
@@ -986,7 +986,7 @@ year,words,sector,korea_near
 2016,1222117,optics,0
 2017,1224881,optics,0
 2018,1258919,optics,0
-2019,1735819,optics,0
+2019,1737330,optics,0
 2020,1068048,optics,0
 2021,948563,optics,0
 2022,967201,optics,0
