@@ -1,7 +1,7 @@
 """Panel review (Ritschl, Crafts): timing tests without the German case and without Britain's tariff of 1932.
 
 Same window test (one-sided binomial) and placebo (milestones shifted by -10..+10 years, 10,000 draws) as in
-tests_sequence.py, for three samples of the core responses. Also the share of all responses after the milestone.
+tests_sequence.py, for four samples of the core responses (the last drops milestones of grade C in data/milestone_quality.csv). Also the share of all responses after the milestone.
 Output: data/tests_timing_sample.txt
 """
 from math import comb
@@ -25,7 +25,10 @@ def binom_p(k, n):
     return sum(comb(n, i) for i in range(k + 1)) / 2 ** n
 
 
+Q = pd.read_csv(D / "milestone_quality.csv").set_index("milestone_id").grade
+e["grade"] = e.sector_milestone.map(Q)
 for name, S in [("all core responses", e), ("without Germany", e[e.case != "DE"]),
+                ("milestones of grade A or B only (data/milestone_quality.csv)", e[e.grade.isin(["A", "B"])]),
                 ("without the British tariff of 1932 (R-DE-06)", e[e.response_id != "R-DE-06"])]:
     for label, sub in [("all", S), ("binding", S[S.binding])]:
         pre, post = window(sub.lag_years)

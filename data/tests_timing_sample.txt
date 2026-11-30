@@ -2,5 +2,7 @@ all core responses, all: N=41, after milestone 36 of 41; window 5 before / 26 af
 all core responses, binding: N=25, after milestone 23 of 25; window 2 before / 18 after, binomial p=0.0002; placebo p=0.0111
 without Germany, all: N=33, after milestone 28 of 33; window 5 before / 25 after, binomial p=0.0002; placebo p=0.0299
 without Germany, binding: N=21, after milestone 19 of 21; window 2 before / 18 after, binomial p=0.0002; placebo p=0.0104
-without the British tariff of 1932 (R-DE-06), all: N=40, after milestone 35 of 40; window 5 before / 26 after, binomial p=0.0001; placebo p=0.0235
-without the British tariff of 1932 (R-DE-06), binding: N=24, after milestone 22 of 24; window 2 before / 18 after, binomial p=0.0002; placebo p=0.0121
+milestones of grade A or B only (data/milestone_quality.csv), all: N=24, after milestone 23 of 24; window 1 before / 20 after, binomial p=0.0000; placebo p=0.0052
+milestones of grade A or B only (data/milestone_quality.csv), binding: N=15, after milestone 15 of 15; window 0 before / 14 after, binomial p=0.0001; placebo p=0.0176
+without the British tariff of 1932 (R-DE-06), all: N=40, after milestone 35 of 40; window 5 before / 26 after, binomial p=0.0001; placebo p=0.0261
+without the British tariff of 1932 (R-DE-06), binding: N=24, after milestone 22 of 24; window 2 before / 18 after, binomial p=0.0002; placebo p=0.0098

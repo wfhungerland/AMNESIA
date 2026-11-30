@@ -1,0 +1,20 @@
+milestone_id,grade,reason
+M-DE-DYE,C,approximate output share from one secondary source; export benchmark only by 1899
+M-DE-SUGAR,A,annual official import statistics for the British market (House of Commons 1888)
+M-DE-STEEL,B,official output statistics; exports reach parity only after 1913
+M-DE-ELEC,C,qualitative firm evidence; export benchmark only by 1913
+M-JP-TEXT,A,cloth export figures from two sources; the milestone is itself export-based
+M-JP-STEEL,B,export statistics and one secondary source; export crossover censored at 1962
+M-JP-TV,B,official US Tariff Commission estimate of market share; export crossover in 1963
+M-JP-AUTO,B,production statistics from several sources; export crossover in 1970
+M-JP-DRAM,C,one industry source without figures
+M-JP-SEMI,B,market shares from two sources; export crossover in 1984
+M-KR-DRAM,C,firm and secondary sources without figures; no trade measure separates DRAM
+M-KR-SHIP,B,order statistics from one source; export crossover in 2001
+M-CN-MFG,B,World Bank value-added series; export crossover in 2005
+M-CN-SOLAR,B,official reports on production; export crossover in 2006
+M-CN-TEL,C,near tie in revenue that turns on exchange rates
+M-CN-EV,B,quarterly sales figures from two sources; export crossover in 2021 (US)
+M-CN-EV-EU,B,quarterly sales figures from two sources; no export crossover against Germany by 2024
+M-CN-CHIP,C,capability rather than market lead
+M-JPGB-COT,B,Indian market statistics; British and Japanese series not fully comparable

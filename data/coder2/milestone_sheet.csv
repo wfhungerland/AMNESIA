@@ -1,0 +1,20 @@
+item,challenger,incumbent,sector,contested_market
+M01,Japan,Britain,cotton piece goods,British India import market; Asian markets
+M02,Korea,Japan,shipbuilding,world market
+M03,Japan,United States,steel,world export market
+M04,Japan,United States,cotton textiles,world export market
+M05,China,United States,electric vehicles,world market (BEV sales)
+M06,Germany,Britain,steel,world output and export markets
+M07,Japan,United States,DRAM,world market
+M08,China,United States,advanced logic chips,world market (leading-edge logic chips)
+M09,Japan,United States,semiconductors overall,world market
+M10,Japan,United States,automobiles,world output and US home market
+M11,Japan,United States,colour television,US home market
+M12,Germany,Britain,synthetic dyes,world market
+M13,Germany,Britain,electrical engineering,world market
+M14,Germany,Britain,beet sugar,British home market
+M15,China,European Union (Germany as largest producer),electric vehicles,world market (BEV sales)
+M16,China,United States,telecom equipment,world market
+M17,Korea,United States,DRAM,world market
+M18,China,United States,manufacturing overall,world output
+M19,China,Germany,solar PV,world market
