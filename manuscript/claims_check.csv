@@ -160,3 +160,6 @@ nr,section,claim,source,checked
 159,4 / B / C.2,"Meilenstein-Noten: Kern A 2, B 10, C 6; ohne C: 23 von 24 nach Meilenstein, Fenster 1/20, Placebo p=0.0052; bindend 15 von 15, Placebo p=0.0176",data/milestone_quality.csv; data/tests_timing_sample.txt,ja (gerechnet)
 160,5.3 / G,"Petenten AD 1980-1999: JP mit Massnahme 41.5 (n=6), ohne 2.4 (n=8), p=0.005; KR 54.8 (n=4) vs 0.0 (n=10), p=0.011; Gewerkschaft JP 50 % vs 12 %",data/crecb_petitioners.txt,ja (gerechnet)
 161,D.2,"Herkunft Register: datierbare Paare nach Kreuzung, Literatur 20 von 24, Sweep 11 von 15",data/broad_register.csv; data/cases_panel.txt,ja (aus Daten)
+162,5.1 / Tabelle 3 / D.6,"Wild-Bootstrap (gleiche Ziehungen): Kreuzung roh 5.35 p=0.020/0.026; mit Exporten und Importen 3.07 p=0.117/0.097; mit US-Exporten 1.35 p=0.312/0.341; Gradient +33 % p=0.113/0.070; Herausforderer-Ratio p=0.213/0.221; ohne SITC 67 p=0.126/0.099",data/robust_wild.txt,ja (gerechnet)
+163,5.3 / G,"China strategisch (Made in China 2025, 8.5.2015): streng 2 von 3 vs 2 von 14, Fisher p=0.121; weit 4 von 8 vs 0 von 9, p=0.029",data/crec_strategic.txt,ja (gerechnet)
+164,G,"Petenten standardisiert: JP 40.2 vs 2.4 p=0.005; KR 52.8 vs 0.0 p=0.011; vor erster Massnahme: JP Halbleiter 2, KR Stahl 1, sonst 0",data/crecb_petitioners.txt,ja (gerechnet)

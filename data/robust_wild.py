@@ -7,7 +7,7 @@ standard error. Two cluster definitions:
   div      SITC two-digit divisions (25);
   measure  groups linked by a common broad measure form one cluster (union over register scopes), other groups
            are their own cluster; this treats each decision, not each group, as the unit of inference.
-Terms: the log export ratio (main gradient, at given challenger exports and US imports) and the challenger-only
+Terms: the crossover indicator (raw and with controls), the log export ratio (main gradient, at given challenger exports and US imports) and the challenger-only
 ratio (challenger exports over US exports at the group's base level, data/robust_disadvantage.py).
 Inputs: data/population_panel.csv, data/broad_register.csv. Output: data/robust_wild.txt
 """
@@ -78,7 +78,7 @@ def wild(term, controls, cl, reps=9999, data=None):
     xt = x - Zm @ coef
     s = pd.Series(xt * u).groupby(P_.loc[Z.index, cl].to_numpy()).sum().to_numpy()
     t0 = s.sum() / np.sqrt((s ** 2).sum())
-    w = rng.choice(WEBB, size=(reps, len(s)))
+    w = np.random.default_rng(20261130).choice(WEBB, size=(reps, len(s)))  # same draws for every test
     ws = w * s
     tb = ws.sum(1) / np.sqrt((ws ** 2).sum(1))
     full = sm.GLM(y, pd.concat([Z, P_.loc[Z.index, [term]]], axis=1), family=sm.families.Poisson()).fit(maxiter=300)
@@ -86,11 +86,15 @@ def wild(term, controls, cl, reps=9999, data=None):
     return b, t0, np.mean(np.abs(tb) >= abs(t0)), np.mean(tb >= t0), len(s)
 
 
-for term, controls, label in [("lr", "lx_ch + lm_us", "log export ratio, at given challenger exports and US imports"),
+for term, controls, label in [("post", "1", "crossover indicator, raw (year x challenger effects only)"),
+                              ("post", "lx_ch + lm_us", "crossover indicator, at given challenger exports and US imports"),
+                              ("post", "lx_ch + lm_us + lx_us", "crossover indicator, also at given US exports"),
+                              ("lr", "lx_ch + lm_us", "log export ratio, at given challenger exports and US imports"),
                               ("lr_chonly", "lm_us", "challenger-only ratio (US exports at base), at given US imports")]:
     for cl in ("div", "measure"):
         b, t0, p2, p1, G = wild(term, controls, cl)
-        out.append(f"{label}; clusters={cl} (G={G}): per doubling {np.expm1(b * np.log(2)):+.0%}, score t={t0:.2f}, "
+        eff = f"rate ratio {np.exp(b):.2f}" if term == "post" else f"per doubling {np.expm1(b * np.log(2)):+.0%}"
+        out.append(f"{label}; clusters={cl} (G={G}): {eff}, score t={t0:.2f}, "
                    f"wild bootstrap p two-sided={p2:.3f}, one-sided={p1:.3f}")
 # where the score comes from: share of the cluster-robust score contributed by SITC 67 (iron and steel)
 steel = P[P["div"] != "67"]

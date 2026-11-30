@@ -28,6 +28,6 @@ python3 data/register_sweep_selection.py data/population_panel.csv > data/regist
 # Sequence and business-cycle tests (Section 4, Appendix C)
 run tests_sequence.py; run tests_cycle.py
 run tests_initiation.py; run tests_robust_timing.py
-run tests_timing_sample.py; run tests_hansard_breaks.py; run hansard_motives.py
+run tests_timing_sample.py; run tests_hansard_breaks.py; run hansard_motives.py; run crec_strategic.py
 # Figures
 python3 manuscript/figures/fig_story.py; python3 manuscript/figures/fig_e1.py; python3 manuscript/figures/fig_e2_crec.py

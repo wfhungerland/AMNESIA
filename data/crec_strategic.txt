@@ -1,0 +1,2 @@
+strict coding: priority sectors with a broad measure 2 of 3 (telecom, semiconductors); other sectors 2 of 14 (steel, aluminium); one-sided Fisher p=0.121
+broad coding: priority sectors with a broad measure 4 of 8 (steel, aluminium, telecom, semiconductors); other sectors 0 of 9 (); one-sided Fisher p=0.029

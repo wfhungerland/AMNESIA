@@ -31,6 +31,8 @@ The coding has to record responses before displacement as carefully as responses
 | 4 | Sectoral binding | binding quantity or price limit for a whole sector, or a trade statute creating new sanction powers |
 | 5 | Broad binding or denial | tariffs on a large share of imports, or denial of technology to a sector or a national champion |
 
+Intergovernmental announcements without legal obligation, such as the Plaza Agreement of 1985, and official findings that oblige negotiations, such as Treasury's designations of currency manipulators, are scored 2 by analogy with procedures: they are official acts, and nothing in them is binding on trade. This is a judgement call; Section D.2 reports what follows if the Plaza Agreement is scored 5.
+
 ## A.3 The core dataset
 
 The core dataset contains 18 sectoral milestones and 41 incumbent responses across the four cases (`data/ds1_milestones.csv`, `data/ds1_responses.csv`, `data/ds1_events.csv`). The electric-vehicle milestone is split by incumbent. Each row cites its source. For Japan, three sectors with disputes before 1980 were added so that the absorption phase would not be empty by construction. These are cotton textiles (milestone 1951), colour television (1970) and steel (1969). For Germany, beet sugar (milestone 1886) was added because the parliamentary record shows it to be the first sector in which Germany became a political issue (Section E.2). One coder has assigned all IR scores. Section A.4 reports a blind second coding.
@@ -330,16 +332,18 @@ p-values in brackets. Models (1) to (5) and (10) to (12) include year × challen
 
 **Inference with few clusters.** The 21 starts come from eight measures in 25 SITC divisions. Conventional cluster-robust errors over-reject in this setting. Table D.6 reports a wild score bootstrap (Kline and Santos 2012): the model is fitted under the null, the score of the tested term is summed by cluster and re-weighted with Webb six-point weights in 9,999 draws (`data/robust_wild.py`, `data/robust_wild.txt`). Two cluster definitions are used: SITC divisions, and groups linked by a common broad measure (147 clusters; one of them joins the groups linked through shared measures, the others are single groups). Most of the score comes from SITC 67, iron and steel: 12.5 of a total of 17.2.
 
-**Table D.6. Wild score bootstrap for the gradient** (Japan and Korea, textiles excluded, 532 group-years, 21 starts)
+**Table D.6. Wild score bootstrap for the panel estimates** (Japan and Korea, textiles excluded, 532 group-years, 21 starts; one-sided p, divisions / measure clusters)
 
-| Term | Per doubling | Clusters | Score t | p, one-sided | p, two-sided |
-|---|---|---|---|---|---|
-| Log export ratio, at given challenger exports and US imports | +33% | divisions (25) | 1.26 | 0.113 | 0.226 |
-| | | measure clusters (147) | 1.31 | 0.064 | 0.129 |
-| Challenger-only ratio (US exports at base), at given US imports | +22% | divisions (25) | 0.99 | 0.217 | 0.435 |
-| | | measure clusters (147) | 1.00 | 0.218 | 0.437 |
-| Log export ratio, without SITC 67 (6 starts) | +38% | divisions (24) | 1.20 | 0.129 | 0.255 |
-| | | measure clusters (146) | 1.33 | 0.098 | 0.197 |
+| Term | Estimate | Score t (divisions) | p, divisions (25) | p, measure clusters (147) |
+|---|---|---|---|---|
+| Crossover indicator, raw | rate ratio 5.35 | 1.46 | 0.020 | 0.026 |
+| Crossover indicator, at given challenger exports and US imports | rate ratio 3.07 | 1.23 | 0.117 | 0.097 |
+| Crossover indicator, also at given US exports | rate ratio 1.35 | 0.50 | 0.312 | 0.341 |
+| Log export ratio, at given challenger exports and US imports | +33% per doubling | 1.26 | 0.113 | 0.070 |
+| Challenger-only ratio (US exports at base), at given US imports | +22% per doubling | 0.99 | 0.213 | 0.221 |
+| Log export ratio, without SITC 67 (6 starts) | +38% per doubling | 1.20 | 0.126 | 0.099 |
+
+All tests use the same 9,999 draws of Webb weights. Two-sided p-values are in `data/robust_wild.txt`. The raw contrast at the crossover survives; the estimates at given exports, and the gradient, do not.
 
 **The American home market.** Import penetration of the US market by the challenger (US imports from the challenger over US shipments of the group; NBER-CES shipments allocated to SITC groups as for employment) predicts broad measures less well than the world-export ratio (`data/robust_homemarket.py`). On the 518 group-years with shipment data (20 starts), the export ratio gives +32 per cent per doubling (14 to 53 per cent), import penetration alone +20 per cent (0 to 45 per cent; p = 0.056). Entered together, the export ratio keeps its effect (+24 per cent, p = 0.041) and import penetration does not (+11 per cent, p = 0.38). Errors are clustered by division. With year × challenger effects, the log export ratio equals the log of the challenger's revealed comparative advantage relative to the United States (Balassa), because the two countries' total exports are absorbed by the effects.
 
@@ -616,7 +620,9 @@ Volume may also reflect earlier protection of the sector (`data/sector_prior.py`
 **Limits of the congressional measures.** The congressional measures have four limits. First, the sample of days is small for sector counts in single years. Second, the text layer of the bound Record contains OCR errors and runs adjacent columns together, which blurs the 30-word window. The noise does not appear to rise over time, however. The share of 20 common English function words in all word tokens is similar in 1958, 1970 and 1985 (0.32, 0.30 and 0.30). Each year uses five sampled days, with 0.9 to 1.6 million words per year (`data/crecb_ocr_check.py`). Third, the title filter of the daily Record misses most economic discussion of China (G.1). Fourth, the measures count attention, not lobbying or votes.
 **Sampling error.** The sector volumes of 1955-1994 rest on 20 sampled sitting days per year. Redrawing the days of each year with replacement (1,000 draws; `data/crecb_days_boot.py`) and recomputing the volumes five years before the crossover gives a ratio of the two group means of 6.4 (95 per cent 4.4 to 9.0) for Japan and 5.6 (4.9 to 6.2) for Korea. The exact permutation p-value has a median of 0.007 and 0.006 and stays below 0.05 in every draw. Two Korean sectors whose window lies after 1994 (washing machines, telecom equipment) come from the full daily Record and keep their published values.
 
-**Petitioners.** Political voice should show in organisation. The Global Antidumping Database lists the domestic petitioners of each American antidumping case (Bown 2016; `data/crecb_petitioners.py`, `data/crecb_petitioners.csv`). Cases initiated in 1980-1999 against any country are mapped to the displaced sectors through their HS codes. The sectors that drew a broad measure had on average 41.5 distinct petitioning firms, unions or associations (Japan, six sectors) and 54.8 (Korea, four sectors), against 2.4 and 0.0 in the sectors without one (exact one-sided permutation p = 0.005 and 0.011). A labour union petitioned in three of the six Japanese sectors with a measure and in one of the eight without (bearings). Most cases begin after the Japanese crossovers, so the measure shows how organised an industry was, not how organised it was before displacement. Steel dominates the counts, and petitioner names are not standardised, so variant spellings of one firm count more than once.
+**Petitioners.** The Global Antidumping Database lists the domestic petitioners of each American antidumping case (Bown 2016; `data/crecb_petitioners.py`, `data/crecb_petitioners.csv`). Cases initiated in 1980-1999 against any country are mapped to the displaced sectors through their HS codes, and petitioner names are standardised. The sectors that drew a broad measure had on average 40.2 distinct petitioning firms, unions or associations (Japan, six sectors) and 52.8 (Korea, four sectors), against 2.4 and 0.0 in the sectors without one (exact one-sided permutation p = 0.005 and 0.011). Before each sector's first broad measure, however, almost no petitions are recorded: two in Japanese semiconductors and one in Korean steel, because the database begins in 1980. The count therefore measures an industry's propensity to seek protection, which is close to the outcome itself, not its voice before displacement. The main text does not use it.
+
+**Strategic sectors against China.** An ex-ante list of strategic sectors is the ten priority areas of Made in China 2025, announced on 8 May 2015 (State Council 2015), three years before the measures of 2018 (`data/crec_strategic.py`). Coded strictly, with the sector's core product named in a priority area, three of the 17 displaced sectors qualify: telecom equipment, semiconductors and cars. Two of them drew a broad measure, against 2 of the other 14 (steel, aluminium; one-sided Fisher p = 0.12). Coded broadly, adding batteries, solar, computers, and steel and aluminium as new materials, 4 of 8 priority sectors drew one and none of the other 9 (p = 0.03). The result turns on steel and aluminium, which drew the Section 232 tariffs on grounds of national security.
 
 ## G.3 What legislators remember: America's own protection in complaints about challengers
 
@@ -872,8 +878,6 @@ This pattern is descriptive. Domestic explanations remain strong (Acemoglu, Aghi
 
 # References
 
-Pritchett, L. and Summers, L. H. (2014) *Asiaphoria Meets Regression to the Mean*. NBER Working Paper 20573.
-
 Acemoglu, D., Aghion, P. and Zilibotti, F. (2006) 'Distance to frontier, selection, and economic growth', *Journal of the European Economic Association*, 4(1), pp. 37-74.
 
 Adams, W. (1979) 'Import restraints and industrial performance: the dilemma of protectionism', *Michigan Yearbook of International Legal Studies* (now *Michigan Journal of International Law*), 1(1), pp. 34-52.
@@ -960,6 +964,8 @@ Ohashi, H. (2005) 'Learning by doing, export subsidies, and industry growth: Jap
 
 PBS NewsHour (2020) 'U.S. drops designation of China as currency manipulator', 13 January. Available at: https://www.pbs.org/newshour/economy/u-s-drops-designation-of-china-as-currency-manipulator (Accessed: 30 November 2026).
 
+Pritchett, L. and Summers, L. H. (2014) *Asiaphoria Meets Regression to the Mean*. NBER Working Paper 20573.
+
 Reagan, R. (1989) 'Statement on tariff increases on Japanese semiconductor products', 17 April 1987, in *Public Papers of the Presidents of the United States: Ronald Reagan, 1987*, Book I. Washington, DC: Office of the Federal Register, pp. 382-383.
 
 Robson, R. (1957) *The Cotton Industry in Britain*. London: Macmillan.
@@ -975,6 +981,8 @@ Schneider, F., Jr. (1926) 'Sugar', *Foreign Affairs*, 4(2), pp. 311-320. doi:10.
 Semiconductor History Museum of Japan (n.d.) '80s trends in the semiconductor industry'. Available at: https://www.shmj.or.jp/english/trends/trd80s.html (Accessed: 25 November 2026).
 
 Sobel, R. (1984) *Car Wars: The Untold Story*. New York: Dutton.
+
+State Council of the People's Republic of China (2015) *Notice of the State Council on the Publication of "Made in China 2025"*. Guofa [2015] No. 28, 8 May. English translation: Center for Security and Emerging Technology, Georgetown University.
 
 Stubbs, T. H., Kentikelenis, A. E. and King, L. P. (2016) 'Catalyzing aid? The IMF and donor behavior in aid allocation', *World Development*, 78, pp. 511-528.
 

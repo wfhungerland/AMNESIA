@@ -7,7 +7,7 @@ displaced sectors of the Congressional test (Table 6; crec_filter.jp_fine_of, cr
 script counts cases and distinct petitioners, and marks sectors in which a labour union or a trade association
 petitioned. Sectors that later drew a broad measure are compared with those that did not (exact one-sided
 permutation test on log(1 + distinct petitioners)). The cases begin in 1980, after most Japanese crossovers, so this
-measures the organisation of the industry, not its organisation before displacement.
+measures the organisation of the industry, not its organisation before displacement. Names are standardised\n(punctuation and legal forms removed); petitioners before the sector's first broad measure are counted separately.
 Output: data/crecb_petitioners.txt, data/crecb_petitioners.csv
 """
 import re
@@ -39,6 +39,11 @@ ASSOC = re.compile(r"association|council|coalition|committee|institute|federatio
 F = F[F.CASE_ID.isin(cases)].copy()
 F["firm"] = F.D_FIRM.fillna("").astype(str).str.strip().str.lower()
 F = F[F.firm != ""]
+# standardise names: punctuation, legal forms and articles removed, so that variant spellings of one firm count once
+STOP = r"\b(the|inc|incorporated|corp|corporation|co|company|companies|ltd|limited|llc|lp|l p|plc|and|of)\b"
+F["firm"] = (F.firm.str.replace(r"[^a-z0-9 ]", " ", regex=True).str.replace(STOP, " ", regex=True)
+             .str.replace(r"\s+", " ", regex=True).str.strip())
+F = F.merge(M[["CASE_ID", "year"]], on="CASE_ID")
 rows = []
 for ch, tab in (("JP", pd.read_csv(D / "ds1_crecb_test.csv")), ("KR", pd.read_csv(D / "ds1_kr_test.csv"))):
     sec_of = (lambda c: jp_fine_of(c)) if ch == "JP" else (lambda c: K.kr_of("s1", c))
@@ -46,8 +51,10 @@ for ch, tab in (("JP", pd.read_csv(D / "ds1_crecb_test.csv")), ("KR", pd.read_cs
     for _, r in tab.iterrows():
         cs = Pr[Pr[f"sec_{ch}"] == r.sector].CASE_ID.unique()
         fs = F[F.CASE_ID.isin(cs)].firm
+        first = r.measure_first_year if r.measure else np.inf
+        fs_pre = F[F.CASE_ID.isin(cs) & (F.year < first)].firm
         rows.append({"challenger": ch, "sector": r.sector, "measure": bool(r.measure), "ad_cases_1980_1999": len(cs),
-                     "petitioners": fs.nunique(), "union": bool(fs.map(lambda x: bool(UNION.search(x))).any()),
+                     "petitioners": fs.nunique(), "petitioners_before_measure": fs_pre.nunique(), "union": bool(fs.map(lambda x: bool(UNION.search(x))).any()),
                      "association": bool(fs.map(lambda x: bool(ASSOC.search(x))).any())})
 R = pd.DataFrame(rows)
 R.to_csv(D / "crecb_petitioners.csv", index=False)
@@ -60,5 +67,9 @@ for ch in ("JP", "KR"):
                f"without {z[~z.measure].petitioners.mean():.1f} (n={n0}); exact one-sided permutation p={p:.3f}; "
                f"union petitioned in {z[z.measure].union.mean():.0%} / {z[~z.measure].union.mean():.0%}; "
                f"association in {z[z.measure].association.mean():.0%} / {z[~z.measure].association.mean():.0%}")
+    zz = z.copy()
+    out.append(f"    {ch}: petitioners before the sector's first broad measure only: with measure "
+               f"{zz[zz.measure].petitioners_before_measure.tolist()} ({', '.join(zz[zz.measure].sector)}), "
+               f"without mean {zz[~zz.measure].petitioners_before_measure.mean():.1f}")
 (D / "crecb_petitioners.txt").write_text("\n".join(out) + "\n")
 print("\n".join(out))
