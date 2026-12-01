@@ -6,17 +6,25 @@
   measure dates, broad (IR >= 4): N=13, before 0, from 13; window 0/11, binomial p=0.0005; placebo mean 0.67, p=0.0644
   initiation dates, broad (IR >= 4): N=13, before 1, from 12; window 1/10, binomial p=0.0059; placebo mean 0.65, p=0.0540
 
+(3c) Advanced-chips milestone dated 2023 (Huawei Mate 60 Pro) instead of 2022:
+  measure dates, all responses: N=41, before 5, from 36; window 5/26, binomial p=0.0001; placebo mean 0.60, p=0.0242
+  initiation dates, all responses: N=41, before 8, from 33; window 8/23, binomial p=0.0053; placebo mean 0.59, p=0.1063
+  measure dates, binding: N=25, before 2, from 23; window 2/18, binomial p=0.0002; placebo mean 0.62, p=0.0124
+  initiation dates, binding: N=25, before 5, from 20; window 5/15, binomial p=0.0207; placebo mean 0.60, p=0.1401
+  measure dates, broad (IR >= 4): N=14, before 1, from 13; window 1/11, binomial p=0.0032; placebo mean 0.65, p=0.0343
+  initiation dates, broad (IR >= 4): N=14, before 2, from 12; window 2/10, binomial p=0.0193; placebo mean 0.63, p=0.1332
+
 (3b) Export crossover instead of the milestone (responses with an exact crossover year):
   classification of all 41: {'post': 28, 'not measurable': 9, 'undetermined': 3, 'absorption': 1}
-  measure dates, all responses: N=23, before 0, from 23; window 0/15, binomial p=0.0000; placebo mean 0.71, p=0.0928
-  initiation dates, all responses: N=23, before 0, from 23; window 0/15, binomial p=0.0000; placebo mean 0.68, p=0.0776
-  measure dates, binding: N=14, before 0, from 14; window 0/10, binomial p=0.0010; placebo mean 0.71, p=0.1548
-  initiation dates, binding: N=14, before 0, from 14; window 0/10, binomial p=0.0010; placebo mean 0.67, p=0.0876
-  measure dates, broad (IR >= 4): N=9, before 0, from 9; window 0/5, binomial p=0.0312; placebo mean 0.72, p=0.3127
-  initiation dates, broad (IR >= 4): N=9, before 0, from 9; window 0/5, binomial p=0.0312; placebo mean 0.71, p=0.2687
+  measure dates, all responses: N=23, before 0, from 23; window 0/15, binomial p=0.0000; placebo mean 0.70, p=0.0942
+  initiation dates, all responses: N=23, before 0, from 23; window 0/15, binomial p=0.0000; placebo mean 0.69, p=0.0820
+  measure dates, binding: N=14, before 0, from 14; window 0/10, binomial p=0.0010; placebo mean 0.71, p=0.1545
+  initiation dates, binding: N=14, before 0, from 14; window 0/10, binomial p=0.0010; placebo mean 0.68, p=0.0918
+  measure dates, broad (IR >= 4): N=9, before 0, from 9; window 0/5, binomial p=0.0312; placebo mean 0.73, p=0.3200
+  initiation dates, broad (IR >= 4): N=9, before 0, from 9; window 0/5, binomial p=0.0312; placebo mean 0.71, p=0.2662
 
 (4) One observation per milestone: first binding response relative to the milestone (sign test, p = 0.5):
-  measure dates: 13 of 15 milestones have their first binding response from the milestone onwards; one-sided p=0.0037; lags of the first response: [-6, -1, 0, 1, 1, 1, 1, 2, 4, 4, 5, 7, 8, 16, 17]
+  measure dates: 14 of 15 milestones have their first binding response from the milestone onwards; one-sided p=0.0005; lags of the first response: [-6, 0, 0, 1, 1, 1, 1, 2, 4, 4, 5, 7, 8, 16, 17]
   measure dates (without chips): 13 of 14 milestones have their first binding response from the milestone onwards; one-sided p=0.0009; lags of the first response: [-6, 0, 1, 1, 1, 1, 2, 4, 4, 5, 7, 8, 16, 17]
-  initiation dates: 10 of 15 milestones have their first binding response from the milestone onwards; one-sided p=0.1509; lags of the first response: [-7, -2, -1, -1, -1, 0, 0, 1, 3, 4, 4, 7, 7, 15, 17]
+  initiation dates: 11 of 15 milestones have their first binding response from the milestone onwards; one-sided p=0.0592; lags of the first response: [-7, -2, -1, -1, 0, 0, 0, 1, 3, 4, 4, 7, 7, 15, 17]
   initiation dates (without chips): 10 of 14 milestones have their first binding response from the milestone onwards; one-sided p=0.0898; lags of the first response: [-7, -2, -1, -1, 0, 0, 1, 3, 4, 4, 7, 7, 15, 17]

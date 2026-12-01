@@ -51,6 +51,14 @@ for lab, sub in [("all responses", x), ("binding", x[x.binding]), ("broad (IR >=
     test(sub, sub.year - sub.milestone_year, "sector_milestone", f"  measure dates, {lab}")
     test(sub, sub.init_year.fillna(sub.year) - sub.milestone_year, "sector_milestone", f"  initiation dates, {lab}")
 
+# (3c) advanced-chips milestone dated to the Huawei Mate 60 Pro (September 2023) instead of July 2022
+y = e.copy()
+y.loc[y.sector_milestone == "M-CN-CHIP", "milestone_year"] = 2023
+out += ["", "(3c) Advanced-chips milestone dated 2023 (Huawei Mate 60 Pro) instead of 2022:"]
+for lab, sub in [("all responses", y), ("binding", y[y.binding]), ("broad (IR >= 4)", y[y.reach_coder1 >= 4])]:
+    test(sub, sub.year - sub.milestone_year, "sector_milestone", f"  measure dates, {lab}")
+    test(sub, sub.init_year.fillna(sub.year) - sub.milestone_year, "sector_milestone", f"  initiation dates, {lab}")
+
 # (3b) export crossover as the primary measure: responses with an exactly dated crossover
 out += ["", "(3b) Export crossover instead of the milestone (responses with an exact crossover year):"]
 c = e[e.export_year_type == "genau"].copy()

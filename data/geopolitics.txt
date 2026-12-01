@@ -27,7 +27,7 @@ Ziele ab 1995: B-20 CN, B-21 CN, B-22 CN, B-30 VN, B-50 CN, B-64 KR, B-67 CN, B-
 Technologieverweigerung (denial) und Massnahmen vor der Verdraengung, mit Lage der Dyade
     unit      id challenger incumbent  year  reach       mode      phase  defense_pact  unga_distance  cinc_ratio
 response R-CN-07         CN        US  2019      5 unilateral       post           0.0          3.206       1.817
-response R-CN-09         CN        US  2022      5 unilateral absorption           0.0          3.523       1.895
+response R-CN-09         CN        US  2022      5 unilateral       post           0.0          3.523       1.895
 register    B-02         KR        US  1962      4 negotiated absorption           1.0            NaN       0.043
 register    B-04         KR        US  1971      4 negotiated absorption           1.0            NaN       0.055
 register    B-14         JP        US  1986      4 negotiated absorption           1.0          1.492       0.368
@@ -44,7 +44,7 @@ UNGA-Abstand und CINC-Verhaeltnis im Meilensteinjahr (Median je Fall)
                       cinc_ratio  unga_distance  defense_pact
 challenger incumbent                                         
 CN         EU             15.576         2.3880           0.0
-           US              1.583         3.2670           0.0
+           US              1.583         3.4890           0.0
 DE         GB              0.654            NaN           0.0
 JP         GB              0.591            NaN           0.0
            US              0.368         1.1490           1.0

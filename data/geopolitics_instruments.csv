@@ -6,7 +6,7 @@ response,R-JP-04,JP,US,1986,4,binding_sector,post,negotiated,0.368,False,1.0,1.0
 response,R-JP-07,JP,US,1988,4,binding_broad,post,unilateral,0.37,False,1.0,1.0,False,1.53,gezielt,vor 1995
 response,R-CN-05,CN,US,2018,5,binding_broad,post,unilateral,1.885,False,0.0,1.0,False,3.379,gezielt,ab 1995 (WTO)
 response,R-CN-07,CN,US,2019,5,denial,post,unilateral,1.817,False,0.0,1.0,True,3.206,gezielt,ab 1995 (WTO)
-response,R-CN-09,CN,US,2022,5,denial,absorption,unilateral,1.895,False,0.0,1.0,True,3.523,gezielt,ab 1995 (WTO)
+response,R-CN-09,CN,US,2022,5,denial,post,unilateral,1.895,False,0.0,1.0,True,3.523,gezielt,ab 1995 (WTO)
 response,R-JP-09,JP,US,1955,4,binding_narrow,post,uncoded,0.113,False,1.0,1.0,False,,gezielt,vor 1995
 response,R-JP-10,JP,US,1957,4,binding_sector,post,negotiated,0.129,False,1.0,1.0,False,0.659,gezielt,vor 1995
 response,R-JP-13,JP,US,1977,4,binding_sector,post,negotiated,0.381,False,1.0,1.0,False,1.134,gezielt,vor 1995
