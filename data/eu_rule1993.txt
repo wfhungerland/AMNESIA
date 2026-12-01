@@ -1,0 +1,14 @@
+Legal acts naming Japan, Korea or China, by period (Cellar, English titles)
+           acts  national  national_outside_textiles  community_quota
+y                                                                    
+1958-1972     2         1                          1                0
+1973-1980   153        13                          3                1
+1981-1986   267        49                         14               14
+1987-1992   206        24                          6                5
+1993-1999   135         0                          0               51
+2000-2010    64         0                          0               45
+
+National-market acts 1958-1992: 87; 1993-2010: 0
+Last national-market act: 1992-11-12 (31992R3295)
+
+After 1992 the only dated broad Community measure outside textiles is E-12 (Regulation 519/94, quotas on Chinese gloves, footwear, tableware, glassware, radios and toys). Its covered groups, from data/pooled_tests.txt: log export ratio at the start minus the mean over shifted years +0.81; four-year import change minus the shifted mean -0.16.

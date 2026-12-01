@@ -3529,10 +3529,10 @@ items}\label{k.-threats-to-validity-and-open-items}}
   only the raw contrast at the crossover is significant (Table D.6).
 \item
   \textbf{European register.} The register is built from the titles of
-  acts and from arrangements reported by GATT and Hansard; three broad
-  entries cannot be dated, and the extra-Community export measure leaves
-  out the members' sales in each other's markets, which the national
-  quotas protected (Section M.4).
+  acts and from arrangements reported by GATT and Hansard, and three
+  broad entries cannot be dated. The measure inside the Community market
+  covers the EC-12 as a whole, not the national markets the quotas
+  protected (Section M.8).
 \end{enumerate}
 
 \hypertarget{l.-convergence-after-displacement}{%
@@ -3766,13 +3766,111 @@ level of measures, the mean log export ratio of the covered groups in
 the start year is 0.29, against −0.35 in shifted years (p = 0.001); the
 four-year import change is 1.14 against 0.70 (p = 0.13).
 
-\textbf{M.4 Limits.} The register covers Community acts by their titles
+\textbf{M.4 One test for both incumbents}
+(\texttt{data/\allowbreak{}pooled\_\allowbreak{}tests.py}, \texttt{data/\allowbreak{}pooled\_\allowbreak{}tests.txt}). The
+measure-level placebo is pooled over the 12 American measure-target
+units against Japan and Korea (Section D) and the 6 European ones. For
+each unit we take the value in the start year minus its mean over the
+shifted years, so that the two export bases do not drive the result; the
+start years of all units are shifted together, 10,000 draws.
+
+{\footnotesize\begin{longtable}[]{@{}
+  >{\RaggedRight\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2018}}
+  >{\RaggedRight\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2936}}
+  >{\RaggedRight\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.1101}}
+  >{\RaggedRight\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2936}}
+  >{\RaggedRight\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.1009}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Units
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Log export ratio: mean difference
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+p
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Four-year change in log imports: mean difference
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+p
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+United States (12) & +0.41 & 0.009 & +0.10 & 0.22 \\
+European Community (6) & +0.63 & 0.001 & +0.43 & 0.13 \\
+Pooled (18) & +0.48 & 0.0005 & +0.21 & 0.085 \\
+\end{longtable}}
+
+One-sided placebo p.~The register pairs give the same picture: in both
+registers together, 35 pairs come after the world-market crossover and
+10 before it (one-sided binomial p = 0.0001); 14 cannot be dated or
+never crossed.
+
+\emph{Stated legal ground.} Each unit carries the legal ground stated in
+the act or the register (\texttt{data/\allowbreak{}register\_\allowbreak{}ground.csv}): a finding
+of import injury (Section 201, Regulation 288/82 Article 15; nine
+units), no formal finding (negotiated restraints and the quotas of
+Regulation 519/94; five), unfair trade (the trigger prices and the
+semiconductor agreement; two), retaliation (the Italian motorcycle
+quota, linked to a dispute on ski boots; one) and national security (the
+machine-tool restraint after a Section 232 petition; one). For the
+injury cases the export ratio at the start exceeds its shifted mean by
+0.66 (p = 0.0006). For all other grounds together the difference is 0.30
+(p = 0.058). Measures taken without an injury finding thus also tend to
+come in years of high relative position, but the evidence is weaker.
+
+\textbf{M.5 Displacement inside the Community market}
+(\texttt{data/\allowbreak{}eu\_\allowbreak{}intra.py}, \texttt{data/\allowbreak{}eu\_\allowbreak{}intra.txt}). A second
+measure compares the challenger's exports to the EC-12 with the members'
+exports to each other in the same group. By this measure the challengers
+stayed far behind: the median ratio is 0.005, and only 3 of the 248
+groups cross, among them video recorders (SITC 891), where Japan passed
+the members' sales to each other in 1980, three years before the
+restraint of 1983. None of the other nine pairs crosses. The ratio was
+higher at the start than four years earlier in nine of ten pairs, and at
+the level of measures it was clearly above its level in shifted years
+(mean log ratio −1.85 against −2.64, p = 0.002). In the panel, a
+doubling of this ratio goes with a start rate 35 per cent higher (wild
+bootstrap one-sided p = 0.073). With both ratios in the model, neither
+is significant (p = 0.38 and 0.17); with eight starts the two cannot be
+told apart. The European measures thus came as the challengers gained on
+the members inside the Community, long before parity.
+
+\textbf{M.6 Membership by year} (\texttt{data/\allowbreak{}eu\_\allowbreak{}membership.py},
+\texttt{data/\allowbreak{}eu\_\allowbreak{}membership.txt}). Here the incumbent is the Community
+of each year: the six founders to 1972, nine members from 1973, ten from
+1981 and twelve from 1986. Its exports are the extra-Community exports
+of these members, and import pressure is the challenger's exports to
+them. The results barely change: the gradient is 41 per cent per
+doubling (p = 0.052), the measure-level placebo gives p = 0.001 for the
+export ratio and p = 0.16 for the import change.
+
+\textbf{M.7 The rule of 1993} (\texttt{data/\allowbreak{}eu\_\allowbreak{}rule1993.py},
+\texttt{data/\allowbreak{}eu\_\allowbreak{}rule1993.txt}). Until 1992 member states could keep
+national quantitative restrictions and, under Article 115 of the EEC
+Treaty, stop indirect imports through other members. Regulation (EC) No
+519/94 removed the remaining national quotas on imports from
+state-trading countries to complete the internal market of 1 January
+1993, and replaced some of them by Community quotas (recitals; OJ L 67,
+10.3.1994, p.~89). Among the 974 acts of the Cellar sweep, 87 legal acts
+from 1958 to 1992 name a member-state market, 24 of them outside
+textiles; the last is of 12 November 1992 (Regulation 3295/92). From
+1993 to 2010 there are none, while acts setting or administering
+Community quotas rise from 20 in 1958-1992 to 96. The only later broad
+measure outside textiles, the quotas of Regulation 519/94 on six Chinese
+products, came when China's export ratio in the covered groups stood
+0.81 log points above its shifted mean, and when import growth did not
+(−0.16). The national response to import surges thus ends with the rules
+that allowed it. With one later measure, this is a consistency check,
+not a test.
+
+\textbf{M.8 Limits.} The register covers Community acts by their titles
 and arrangements reported by GATT and Hansard; informal arrangements
 that left no trace in these sources are missing. Three broad entries
 cannot be dated (national car quotas, machine tools, steel). The
-world-market crossover uses extra-Community exports, which leave out the
-members' sales in each other's markets, the main market the national
-quotas protected.
+measures inside the Community market use the EC-12 as a whole and do not
+separate the national markets that the quotas protected. The
+classification of acts in M.7 rests on their titles.
 
 \hypertarget{references-for-the-appendix}{%
 \section*{References for the

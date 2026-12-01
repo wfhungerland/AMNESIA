@@ -1,0 +1,23 @@
+== log export ratio at the start, minus the mean over shifted years
+  United States: 12 measure-target units; mean difference +0.41; one-sided placebo p=0.0087
+  European Community: 6 measure-target units; mean difference +0.63; one-sided placebo p=0.0011
+  pooled: 18 measure-target units; mean difference +0.48; one-sided placebo p=0.0005
+    units: B-03 JP -0.55; B-05 JP +0.22; B-06 KR +0.73; B-07 JP +0.14; B-08 KR +0.72; B-09 JP +0.40; B-10 JP +0.25; B-12 JP +0.57; B-13 JP +0.73; B-13 KR +0.86; B-14 JP +0.21; B-15 JP +0.63; E-01 JP +0.12; E-03 JP +0.69; E-04 JP +0.16; E-09 KR +1.01; E-10 KR +1.01; E-12 CN +0.81
+== four-year change in log imports from the challenger at the start, minus the mean over shifted years
+  United States: 12 measure-target units; mean difference +0.10; one-sided placebo p=0.2218
+  European Community: 6 measure-target units; mean difference +0.43; one-sided placebo p=0.1320
+  pooled: 18 measure-target units; mean difference +0.21; one-sided placebo p=0.0851
+    units: B-03 JP -0.28; B-05 JP +0.42; B-06 KR +0.54; B-07 JP +0.03; B-08 KR +0.65; B-09 JP +0.35; B-10 JP +0.13; B-12 JP -0.72; B-13 JP -0.15; B-13 KR +0.17; B-14 JP +0.17; B-15 JP -0.06; E-01 JP -0.03; E-03 JP +0.28; E-04 JP +0.03; E-09 KR +1.23; E-10 KR +1.23; E-12 CN -0.16
+
+== log export ratio by stated legal ground, both incumbents
+  import injury: 9 units; mean difference +0.66; one-sided placebo p=0.0006
+  no formal finding: 5 units; mean difference +0.27; one-sided placebo p=0.1832
+  unfair trade: 2 units; mean difference +0.30; one-sided placebo p=0.1848
+  retaliation: 1 units; mean difference +0.12; one-sided placebo p=0.5022
+  national security: 1 units; mean difference +0.63; one-sided placebo p=0.0000
+  all grounds other than import injury: 9 units; mean difference +0.30; one-sided placebo p=0.0576
+
+Pair test, both registers (US figures from data/population_test.txt, all sectors):
+  European Community, outside textiles: 4 after the world-market crossover, 2 before, 4 never crossed
+  United States, all sectors: 31 after the crossover, 8 before, 10 not datable
+  pooled: 35 after, 10 before; share after 0.78; one-sided binomial p=0.0001

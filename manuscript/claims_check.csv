@@ -170,3 +170,7 @@ nr,section,claim,source,checked
 169,M,"E-11 OJ L 69 15.3.1980; E-16 OJ L 29 4.2.1986",Cellar SPARQL,ja (an der Quelle 01.12.2026)
 170,G.1,"China-Anteil an Sektordebatten nach Kreuzung hoeher in 8 von 9 Sektoren (Ausnahme Chemie)",online_appendix Table G.2,ja (gerechnet)
 171,D,"531 statt 532 Gruppenjahre: eine Gruppe-Jahr ohne US-Weltimporte (Abdeckung 0.999)",data/robust_disadvantage.txt,ja (gerechnet)
+172,6.2 / M.4,"Gepoolt USA+EG: 18 Einheiten, Exportverhaeltnis +0.48 p=0.0005 (USA +0.41 p=0.009; EG +0.63 p=0.001); Importaenderung +0.21 p=0.085; Paare 35 nach, 10 vor, binomial p=0.0001; Rechtsgrund Verletzung 9 Einheiten +0.66 p=0.0006, uebrige +0.30 p=0.058",data/pooled_tests.txt; data/register_ground.csv,ja (gerechnet)
+173,6.2 / M.5,"EG-Binnenmarkt: Median 0.005; 3 von 248 Gruppen kreuzen; E-03 Kreuzung 1980; 9 von 10 Paaren Verhaeltnis gestiegen; Placebo -1.85 vs -2.64 p=0.002; Panel +35 % p=0.073; beide Verhaeltnisse p=0.38 / 0.17",data/eu_intra.txt,ja (gerechnet)
+174,6.2 / M.6,"Mitgliedschaft je Jahr: Gradient +41 % p=0.052; Placebo Exportverhaeltnis p=0.001, Importaenderung p=0.164",data/eu_membership.txt,ja (gerechnet)
+175,6.2 / M.7,"Nationale Rechtsakte 1958-1992: 87 (24 ausserhalb Textil), 1993-2010: 0; letzter 12.11.1992 (31992R3295); Gemeinschaftsquoten 20 vs 96; VO 519/94 Erwaegungsgruende: nationale Beschraenkungen beseitigt, Binnenmarkt 1.1.1993; OJ L 67 10.3.1994 p. 89",data/eu_rule1993.txt; Cellar 31994R0519,ja (gerechnet; Quelle gelesen 01.12.2026)

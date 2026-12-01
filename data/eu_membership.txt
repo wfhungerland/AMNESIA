@@ -1,0 +1,10 @@
+Membership by year: incumbent exports matched for 1.000 of group-years; median ratio of extra-Community exports (members of the year) to those of the fixed EC-12 1.07
+
+(b) Panel, wild score bootstrap over SITC divisions
+    log export ratio, at given exports and EC imports: per doubling +41%; score t=1.62; wild bootstrap one-sided p=0.052 (G=26, starts=8, N=329)
+    log imports into the EC, at given challenger exports: per doubling +154%; score t=1.41; wild bootstrap one-sided p=0.084 (G=26, starts=8, N=329)
+    four-year change of log imports into the EC: per doubling -21%; score t=-1.15; wild bootstrap one-sided p=0.863 (G=26, starts=8, N=329)
+
+(c) Measure-level placebo
+    log export ratio: 6 measures; mean at the start 0.28, shifted -0.32; one-sided p=0.001
+    four-year change of log imports into the EC: 6 measures; mean at the start 1.14, shifted 0.76; one-sided p=0.164

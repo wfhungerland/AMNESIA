@@ -1,0 +1,24 @@
+Intra-Community exports matched for 1.000 of group-years; median ratio of challenger exports to the EC-12 to intra-EC exports 0.005
+Groups with an intra-market crossover: 3 of 248
+
+(a) Pairs of broad EU measure and target group, intra-market crossover
+eu_id challenger code  year  cross_in  lr_in_at_start  lr_in_4y_before
+ E-12         CN  665  1994       NaN           -4.36            -5.32
+ E-12         CN  666  1994       NaN           -1.59            -3.03
+ E-12         CN  724  1994       NaN           -2.70            -5.30
+ E-12         CN  851  1994       NaN           -2.59            -3.78
+ E-12         CN  894  1994       NaN           -1.45            -3.04
+ E-01         JP  732  1977       NaN           -2.48            -2.86
+ E-04         JP  732  1991       NaN           -2.09            -1.98
+ E-03         JP  891  1983    1980.0            0.67            -0.15
+ E-09         KR  851  1988       NaN           -2.34            -3.15
+ E-10         KR  851  1988       NaN           -2.34            -3.15
+after the intra-market crossover: 1; before: 0; never crossed: 9; intra-market ratio higher than four years before: 9 of 10
+
+(b) Panel, Poisson with year x challenger effects, wild score bootstrap over SITC divisions
+    log intra-market ratio, at given challenger exports: per doubling +35%; score t=1.46; wild bootstrap one-sided p=0.073 (G=26, starts=8, N=329)
+    log intra-market ratio, at given exports and the world-market ratio: per doubling +12%; score t=0.36; wild bootstrap one-sided p=0.384 (G=26, starts=8, N=329)
+    world-market ratio, at given exports and the intra-market ratio: per doubling +39%; score t=1.03; wild bootstrap one-sided p=0.169 (G=26, starts=8, N=329)
+
+(c) Measure-level placebo, log intra-market ratio: 6 measures; mean at the start -1.85, shifted -2.64; one-sided p=0.002
+    E-01 -2.48; E-03 0.67; E-04 -2.09; E-09 -2.34; E-10 -2.34; E-12 -2.54
