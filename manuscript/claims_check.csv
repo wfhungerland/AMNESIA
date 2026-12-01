@@ -175,3 +175,4 @@ nr,section,claim,source,checked
 174,6.2 / M.6,"Mitgliedschaft je Jahr: Gradient +41 % p=0.052; Placebo Exportverhaeltnis p=0.001, Importaenderung p=0.164",data/eu_membership.txt,ja (gerechnet)
 175,6.2 / M.7,"Nationale Rechtsakte 1958-1992: 87 (24 ausserhalb Textil), 1993-2010: 0; letzter 12.11.1992 (31992R3295); Gemeinschaftsquoten 20 vs 96; VO 519/94 Erwaegungsgruende: nationale Beschraenkungen beseitigt, Binnenmarkt 1.1.1993; OJ L 67 10.3.1994 p. 89",data/eu_rule1993.txt; Cellar 31994R0519,ja (gerechnet; Quelle gelesen 01.12.2026)
 176,Abstract / 1,"Abstract 248 Woerter (Limit WD 250); gepoolter Test als staerkster Beleg in Abstract, Einleitung und Highlights",data/pooled_tests.txt,ja
+177,1-8,"Kuerzung: Haupttext 12.198 -> 9.962 Woerter inkl. Daten- und KI-Erklaerung (ohne Abstract, Tabellen, Abbildungen, Literatur); Sweep: 15 aufgenommene Massnahmen, 14 davon Textil",manuscript/main.tex,ja (gezaehlt)
