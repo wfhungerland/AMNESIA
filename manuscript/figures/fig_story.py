@@ -103,31 +103,17 @@ q["bin"] = (np.floor(q.rel / 2) * 2).astype(int)
 q = q[q.bin.between(-10, 10)]
 ad = q[(q.year >= 1988) & (q.year <= 2015)]
 r2 = ad.groupby("bin").apply(lambda g: 100 * g.ad_cases.sum() / len(g), include_groups=False)
-fig, axs = plt.subplots(1, 2, figsize=(6.6, 2.9))
-ax = axs[0]
+fig, ax = plt.subplots(figsize=(5.4, 3.0))
 x = np.arange(len(labels))
-ax.bar(x, 100 * r1["mean"].values, width=0.72, color=BLUE, edgecolor="white", linewidth=1.2, zorder=2)
+ax.bar(x, 100 * r1["mean"].values, width=0.7, color=BLUE, edgecolor="white", linewidth=1.2, zorder=2)
 for k, (m, n) in enumerate(zip(r1["mean"].values, r1["sum"].values)):
-    note(ax, k, 100 * m + 0.05, f"{int(n)}", ha="center", va="bottom")
-ax.set_xticks(x, labels)
-ax.set_xlabel("Challenger's exports relative to US exports")
-ax.set_ylabel("Starts per 100 group-years")
-ax.set_ylim(0, 100 * r1["mean"].max() * 1.2)
-title(ax, "Broad measures, Japan and Korea")
+    note(ax, k, 100 * m + 0.05, f"{int(n)} start{'s' if n != 1 else ''}", ha="center", va="bottom", fontsize=7)
+ax.set_xticks(x, ["less than\na quarter", "a quarter\nto half", "half to\nequal", "equal to\ndouble", "more than\ndouble"])
+ax.set_xlabel("Japan's or Korea's exports of the product group, relative to American exports")
+ax.set_ylabel("Broad measures started\nper 100 groups and year")
+ax.set_ylim(0, 100 * r1["mean"].max() * 1.25)
+title(ax, "Broad American measures became more frequent as the challenger caught up")
 tidy(ax)
-ax = axs[1]
-colors = [GRAY if b < 0 else ORANGE for b in r2.index]
-ax.bar(r2.index + 1, r2.values, width=1.75, color=colors, edgecolor="white", linewidth=1.2, zorder=2)
-ax.axvline(0, color=INK, lw=0.8, zorder=3)
-top = ax.get_ylim()[1] * 1.15
-ax.set_ylim(0, top)
-note(ax, -0.4, top * 0.98, "before", ha="right", va="top")
-note(ax, 0.4, top * 0.98, "after the crossover", ha="left", va="top")
-ax.set_xticks(range(-10, 11, 4))
-ax.set_xlabel("Years from the export crossover")
-title(ax, "US antidumping cases, 1988-2015")
-tidy(ax)
-fig.tight_layout(w_pad=2.5)
 save(fig, "fig4_rates")
 print("Fig. 3 left:", r1.assign(rate=lambda z: (100 * z["mean"]).round(2)).to_dict("index"))
 
