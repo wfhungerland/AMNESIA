@@ -26,40 +26,47 @@ ms = pd.read_csv(D / "ds1_milestones.csv").set_index("milestone_id")
 # ---- Fig. 1: export ratios in four sectors
 ex = pd.read_csv(D / "ds1_export_series.csv")
 ex["o"] = ex.classification.map({"S1": 0, "S2": 1, "S3": 2, "HS": 3})
-panels = [("JP-STEEL", "M-JP-STEEL", "Japan, steel", "US"), ("JP-TV", "M-JP-TV", "Japan, television sets", "US"),
-          ("JP-AUTO", "M-JP-AUTO", "Japan, passenger cars", "US"), ("CN-SOLAR", "M-CN-SOLAR", "China, solar cells", "Germany")]
+panels = [("JP-STEEL", "M-JP-STEEL", "Japan, steel", "the US"), ("JP-TV", "M-JP-TV", "Japan, television sets", "the US"),
+          ("JP-AUTO", "M-JP-AUTO", "Japan, passenger cars", "the US"), ("CN-SOLAR", "M-CN-SOLAR", "China, solar cells", "Germany")]
 fig, axs = plt.subplots(2, 2, figsize=(6.6, 4.8))
 for ax, (sec, mid, ttl, inc) in zip(axs.flat, panels):
     s = ex[ex.sector == sec].sort_values("o").drop_duplicates(["role", "year"], keep="first")
     w = s.pivot(index="year", columns="role", values="value_usd").dropna()
     ratio = w.challenger / w.incumbent
     ax.set_yscale("log")
-    lo, hi = min(ratio.min(), 1) / 1.35, max(ratio.max(), 1) * 1.35
+    lo, hi = min(ratio.min(), 1) / 1.35, max(ratio.max(), 1) * 2.4
     ax.set_ylim(lo, hi)
     ax.axhspan(1, hi, color=SOFT, lw=0, zorder=0)
     ax.axhline(1, color=INK, lw=0.8, zorder=1)
     ax.plot(ratio.index, ratio.values, color=BLUE, zorder=3)
     my = int(ms.loc[mid, "year"])
     ax.axvline(my, color=MUTED, lw=0.8, ls=(0, (2, 2)), zorder=2)
-    note(ax, my, lo * 1.12, f" milestone {my}", va="bottom", ha="left")
+    mlab = {"M-JP-STEEL": "largest exporter\nin the world", "M-JP-TV": "30% of the\nUS market", "M-JP-AUTO": "largest producer\nin the world",
+            "M-CN-SOLAR": "largest producer\nin the world"}[mid]
+    note(ax, my - 0.3, lo * 1.12, f"{mlab}, {my}", va="bottom", ha="right", fontsize=6.6, linespacing=1.0)
     b = ev[(ev.sector_milestone == mid) & ev.type.str.startswith("binding")]
-    for y in sorted(b.year.unique()):
+    NAMES = {"R-JP-14": "export restraint", "R-JP-12": "dumping duties", "R-JP-13": "import cap", "R-JP-02": "export restraint",
+             "R-CN-02": "US duties", "R-CN-03": "EU duties"}
+    k = 0
+    for r in b.sort_values("year").itertuples():
+        y = r.year
         if ratio.index.min() <= y <= ratio.index.max():
             yy = ratio.loc[ratio.index[np.abs(ratio.index - y).argmin()]]
             ax.plot([y], [yy], marker="v", ms=7.5, color=ORANGE, mec="white", mew=1.2, ls="none", zorder=4)
-    title(ax, f"{ttl} ({inc} = 1)")
+            ax.annotate(f"{NAMES.get(r.response_id, 'measure')} {y}", (y, yy), xytext=(0, 9 + 9 * (k % 2)),
+                        textcoords="offset points", ha="center", fontsize=6.8, color=INK)
+            k += 1
+    title(ax, f"{ttl}: exports relative to {inc}")
     tidy(ax)
     ax.yaxis.set_major_locator(mt.LogLocator(base=10, subs=(1, 2, 5)))
-    ax.yaxis.set_major_formatter(mt.FuncFormatter(lambda v, _: f"{v:g}"))
+    ax.yaxis.set_major_formatter(mt.FuncFormatter(lambda v, _: "equal" if v == 1 else (f"{v:g}×" if v > 1 else f"{v:g}×")))
     ax.yaxis.set_minor_locator(mt.NullLocator())
     ax.xaxis.set_major_locator(mt.MaxNLocator(integer=True, nbins=5))
     ax.set_xlim(ratio.index.min() - 0.5, ratio.index.max() + 0.5)
-note(axs[0, 0], axs[0, 0].get_xlim()[1] - 0.3, 1.06, "challenger ahead", va="bottom", ha="right", fontsize=7)
-h = [plt.Line2D([], [], color=BLUE, lw=2), plt.Line2D([], [], marker="v", ms=7.5, color=ORANGE, mec="white", ls="none"),
-     plt.Line2D([], [], color=MUTED, lw=0.8, ls=(0, (2, 2)))]
-fig.legend(h, ["challenger's exports relative to the incumbent's (log scale)", "binding response", "displacement milestone"],
-           loc="upper left", bbox_to_anchor=(0.0, 1.05), ncol=3, handlelength=1.6, columnspacing=1.4)
-fig.tight_layout(h_pad=1.6, w_pad=2.0)
+note(axs[0, 1], axs[0, 1].get_xlim()[1] - 0.3, 1.08, "shaded: challenger ahead", va="bottom", ha="right", fontsize=6.8)
+fig.suptitle("In each sector, the binding response (triangle) came once the challenger's exports had overtaken the leader's",
+             x=0.0, ha="left", fontsize=8.6, fontweight="semibold", color=INK)
+fig.tight_layout(h_pad=1.8, w_pad=2.0)
 save(fig, "fig2_exports")
 
 # ---- Fig. 2: timing of the core responses
